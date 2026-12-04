@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pyfc-001",
+    "topic": "Big O",
+    "front": "What does Big O describe?",
+    "back": "An asymptotic upper bound on how an algorithm's cost grows with input size."
+  },
+  {
+    "id": "pyfc-002",
+    "topic": "Big O",
+    "front": "What does n mean in a complexity estimate?",
+    "back": "The input size, such as the number of elements in a list."
+  },
+  {
+    "id": "pyfc-003",
+    "topic": "Big O",
+    "front": "Why is 1000n + 50 classified as O(n)?",
+    "back": "Constant factors and lower-order terms do not change the asymptotic growth rate."
+  },
+  {
+    "id": "pyfc-004",
+    "topic": "Big O",
+    "front": "How do common complexity classes rank by increasing growth rate?",
+    "back": "O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ)."
+  },
+  {
+    "id": "pyfc-005",
+    "topic": "Big O",
+    "front": "Does better asymptotic complexity guarantee faster execution for every input size?",
+    "back": "No. Constant factors and other costs may dominate for small inputs."
+  },
+  {
+    "id": "pyfc-006",
+    "topic": "Context managers",
+    "front": "Which methods implement the context manager protocol?",
+    "back": "__enter__() enters the context; __exit__() handles exit and cleanup."
+  },
+  {
+    "id": "pyfc-007",
+    "topic": "Context managers",
+    "front": "What happens when __exit__() returns a truthy value after an exception?",
+    "back": "The exception is suppressed. Execution continues after the with block."
+  },
+  {
+    "id": "pyfc-008",
+    "topic": "Iterators",
+    "front": "How does an iterable differ from an iterator?",
+    "back": "An iterable can provide an iterator. An iterator yields successive items and tracks its position."
+  },
+  {
+    "id": "pyfc-009",
+    "topic": "Iterators",
+    "front": "What does iter(iterator) return?",
+    "back": "The same iterator, without resetting its position."
+  },
+  {
+    "id": "pyfc-010",
+    "topic": "Generators",
+    "front": "What happens when a generator reaches yield?",
+    "back": "It produces a value and suspends execution, preserving its state."
+  },
+  {
+    "id": "pyfc-011",
+    "topic": "Generators",
+    "front": "Does a generator expression automatically make its input collection lazy?",
+    "back": "No. It generates results lazily; an already-created input collection still occupies memory."
+  },
+  {
+    "id": "pyfc-012",
+    "topic": "Exceptions",
+    "front": "Which except handler runs when several handlers match?",
+    "back": "The first matching handler in source order."
+  },
+  {
+    "id": "pyfc-013",
+    "topic": "Exceptions",
+    "front": "When does the else block of try/except run?",
+    "back": "When try completes normally, without an exception or an early control-flow exit."
+  },
+  {
+    "id": "pyfc-014",
+    "topic": "Exceptions",
+    "front": "Why is returning from a finally block dangerous?",
+    "back": "It can override an earlier return value or suppress a pending exception."
+  },
+  {
+    "id": "pyfc-015",
+    "topic": "Objects and copying",
+    "front": "What does a shallow copy share with the original?",
+    "back": "References to nested objects; the outer container is new."
+  },
+  {
+    "id": "pyfc-016",
+    "topic": "Functions",
+    "front": "When are default parameter values evaluated?",
+    "back": "When the function is defined, not on each call."
+  },
+  {
+    "id": "pyfc-017",
+    "topic": "Functions",
+    "front": "What do *args and **kwargs collect in a function definition?",
+    "back": "*args collects extra positional arguments in a tuple; **kwargs collects extra keyword arguments in a dict."
+  },
+  {
+    "id": "pyfc-018",
+    "topic": "Truthiness",
+    "front": "Why can value or default produce an unexpected result when value is 0?",
+    "back": "0 is falsy, so or returns the default even though 0 may be a valid value."
+  },
+  {
+    "id": "pyfc-019",
+    "topic": "Closures",
+    "front": "What is late binding in a closure?",
+    "back": "A captured variable is looked up when the function is called, not when it is created."
+  },
+  {
+    "id": "pyfc-020",
+    "topic": "Classes",
+    "front": "What happens when an instance assigns to an ordinary class attribute name?",
+    "back": "It normally creates or updates an instance attribute that shadows the class attribute."
+  }
+]
