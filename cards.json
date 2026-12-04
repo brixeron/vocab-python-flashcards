@@ -158,5 +158,53 @@
     "back": "It normally creates or updates an instance attribute that shadows the class attribute.",
     "front_uk": "Що відбувається при присвоєнні через екземпляр за ім’ям звичайного атрибута класу?",
     "back_uk": "Зазвичай створюється або оновлюється атрибут екземпляра, який затінює атрибут класу."
+  },
+  {
+    "id": "pyfc-021",
+    "topic": "Hashability",
+    "front": "What makes an object hashable?",
+    "back": "It has a hash that stays constant throughout its lifetime, and equal hashable objects have equal hashes.",
+    "front_uk": "Що робить об’єкт хешованим (hashable)?",
+    "back_uk": "Його хеш залишається сталим протягом життя об’єкта, а рівні хешовані об’єкти мають однакові хеші."
+  },
+  {
+    "id": "pyfc-022",
+    "topic": "Hashability",
+    "front": "When is a tuple hashable?",
+    "back": "Only when all its elements are hashable.",
+    "front_uk": "Коли кортеж є хешованим?",
+    "back_uk": "Лише коли всі його елементи є хешованими."
+  },
+  {
+    "id": "pyfc-023",
+    "topic": "Hashability",
+    "front": "Can a mutable object be hashable?",
+    "back": "Yes. An ordinary instance with default identity-based equality and hashing remains hashable when its attributes change.",
+    "front_uk": "Чи може змінюваний об’єкт бути хешованим?",
+    "back_uk": "Так. Звичайний екземпляр із рівністю та хешуванням за ідентичністю залишається хешованим при зміні атрибутів."
+  },
+  {
+    "id": "pyfc-024",
+    "topic": "Hashability",
+    "front": "Why must dict keys and set elements be hashable?",
+    "back": "Hash tables use stable hashes and equality to locate keys and elements reliably.",
+    "front_uk": "Чому ключі dict та елементи set мають бути хешованими?",
+    "back_uk": "Хеш-таблиці використовують стабільні хеші та рівність, щоб надійно знаходити ключі й елементи."
+  },
+  {
+    "id": "pyfc-025",
+    "topic": "Hashability",
+    "front": "Does the same hash imply that two objects are equal?",
+    "back": "No. Different objects can have the same hash; this is a hash collision.",
+    "front_uk": "Чи означає однаковий хеш, що два об’єкти рівні?",
+    "back_uk": "Ні. Різні за рівністю об’єкти можуть мати однаковий хеш — це хеш-колізія."
+  },
+  {
+    "id": "pyfc-026",
+    "topic": "Hashability",
+    "front": "Why is hashing a key by a mutable attribute unsafe?",
+    "back": "Changing that attribute can change the hash, so a dict or set may no longer find the key.",
+    "front_uk": "Чому небезпечно хешувати ключ за змінюваним атрибутом?",
+    "back_uk": "Зміна цього атрибута може змінити хеш, тому dict або set може більше не знайти ключ."
   }
 ]
