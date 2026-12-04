@@ -206,5 +206,85 @@
     "back": "Changing that attribute can change the hash, so a dict or set may no longer find the key.",
     "front_uk": "Чому небезпечно хешувати ключ за змінюваним атрибутом?",
     "back_uk": "Зміна цього атрибута може змінити хеш, тому dict або set може більше не знайти ключ."
+  },
+  {
+    "id": "pyfc-027",
+    "topic": "Scope",
+    "front": "What does LEGB stand for in Python name lookup?",
+    "back": "Local, Enclosing, Global, Built-in.",
+    "front_uk": "Що означає LEGB у пошуку імен Python?",
+    "back_uk": "Local (локальна), Enclosing (зовнішня функція), Global (глобальна), Built-in (вбудована)."
+  },
+  {
+    "id": "pyfc-028",
+    "topic": "Scope",
+    "front": "When is nonlocal needed in a nested function?",
+    "back": "To rebind a name in an enclosing function scope; mutating an existing object does not require it.",
+    "front_uk": "Коли у вкладеній функції потрібен nonlocal?",
+    "back_uk": "Для переприв’язування імені в області зовнішньої функції; зміна наявного об’єкта його не потребує."
+  },
+  {
+    "id": "pyfc-029",
+    "topic": "Functions",
+    "front": "What do / and * mean in a function signature?",
+    "back": "Parameters before / are positional-only; parameters after a bare * are keyword-only.",
+    "front_uk": "Що означають / та * у сигнатурі функції?",
+    "back_uk": "Параметри перед / — лише позиційні, після окремої * — лише іменовані."
+  },
+  {
+    "id": "pyfc-030",
+    "topic": "Functions",
+    "front": "Can one parameter receive both a positional and a keyword argument in one call?",
+    "back": "No. Binding the same parameter twice causes an error.",
+    "front_uk": "Чи можна в одному виклику передати одному параметру позиційний та іменований аргумент?",
+    "back_uk": "Ні. Подвійне прив’язування аргументів до одного параметра спричиняє помилку."
+  },
+  {
+    "id": "pyfc-031",
+    "topic": "Loops",
+    "front": "When does a loop's else block execute?",
+    "back": "When the loop finishes normally, including zero iterations; not when it exits via break.",
+    "front_uk": "Коли виконується блок else циклу?",
+    "back_uk": "При нормальному завершенні циклу, навіть без ітерацій; не при виході через break."
+  },
+  {
+    "id": "pyfc-032",
+    "topic": "Big O",
+    "front": "How do time complexity and space complexity differ?",
+    "back": "Time complexity describes growth of work; space complexity describes growth of memory use.",
+    "front_uk": "Чим відрізняються часова та просторова складності?",
+    "back_uk": "Часова описує зростання обсягу роботи; просторова — зростання використання пам’яті."
+  },
+  {
+    "id": "pyfc-033",
+    "topic": "Big O",
+    "front": "What is the worst-case output space of filtering n items into a new list?",
+    "back": "O(n), because every item may pass the filter; auxiliary space excluding the output can be O(1).",
+    "front_uk": "Яка просторова складність результату фільтрації n елементів у новий список у найгіршому випадку?",
+    "back_uk": "O(n), бо всі елементи можуть пройти фільтр; без урахування результату допоміжна пам’ять може бути O(1)."
+  },
+  {
+    "id": "pyfc-034",
+    "topic": "Context managers",
+    "front": "What is bound to the name after as in a with statement?",
+    "back": "The return value of __enter__(), which need not be the context manager itself.",
+    "front_uk": "Що прив’язується до імені після as у конструкції with?",
+    "back_uk": "Значення, повернене __enter__(); це не обов’язково сам контекстний менеджер."
+  },
+  {
+    "id": "pyfc-035",
+    "topic": "Context managers",
+    "front": "Does with call __exit__() if __enter__() raises an exception?",
+    "back": "No. __exit__() is called when leaving a successfully entered context.",
+    "front_uk": "Чи викликає with метод __exit__(), якщо __enter__() породжує виняток?",
+    "back_uk": "Ні. __exit__() викликається при виході з контексту, вхід до якого був успішним."
+  },
+  {
+    "id": "pyfc-036",
+    "topic": "Exceptions",
+    "front": "Can finally mutate an object already selected by return?",
+    "back": "Yes. The return expression is evaluated before finally, but the function exits after finally.",
+    "front_uk": "Чи може finally змінити об’єкт, уже вибраний інструкцією return?",
+    "back_uk": "Так. Вираз return обчислюється до finally, але вихід із функції відбувається після finally."
   }
 ]
