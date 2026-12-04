@@ -52,12 +52,21 @@ function render(){
   const c=queue[index];$("message").hidden=true;$("study").hidden=false;
   $("position").textContent=(index+1)+" / "+queue.length;$("topic").textContent=c.topic;
   $("progress").max=queue.length;$("progress").value=index;
-  $("side").textContent=revealed?"ВІДПОВІДЬ":"ЗАПИТАННЯ";renderCardText(revealed?c.back:c.front);
+  $("side").textContent=revealed?"ВІДПОВІДЬ":"ЗАПИТАННЯ";renderCardText(revealed?c.back:c.front,revealed?c.back_uk:c.front_uk);
   $("card").setAttribute("aria-pressed",String(revealed));$("card").setAttribute("aria-label",revealed?"Показати запитання":"Показати відповідь");
   $("miss").disabled=!revealed;$("know").disabled=!revealed;
 }
-function renderCardText(value){
-  const el=$("card-text");el.replaceChildren();
+function renderCardText(english,ukrainian){
+  const root=$("card-text");root.replaceChildren();
+  for(const [lang,value] of [["en",english],["uk",ukrainian]]){
+    const block=document.createElement("span");block.className="card-language";block.lang=lang;
+    const label=document.createElement("span");label.className="language-label";label.textContent=lang==="en"?"EN":"UK";label.setAttribute("aria-hidden","true");
+    const el=document.createElement("span");el.className="language-text";
+    appendCardText(el,value);
+    block.append(label,el);root.append(block);
+  }
+}
+function appendCardText(el,value){
   // Only text nodes and code elements: never interpret card content as HTML.
   for(const part of value.split(/(```[\s\S]*?```|`[^`\n]+`)/g)){
     if(part.startsWith("```")&&part.endsWith("```")){
@@ -100,9 +109,9 @@ $("card").addEventListener("click",()=>{revealed=!revealed;render();});
 $("know").addEventListener("click",()=>rate(true));$("miss").addEventListener("click",()=>rate(false));
 async function init(){
   try{
-    const response=await fetch("./cards.json?v=1");if(!response.ok)throw Error("HTTP "+response.status);
+    const response=await fetch("./cards.json?v=2");if(!response.ok)throw Error("HTTP "+response.status);
     const data=await response.json();
-    if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","topic","front","back"].every(k=>typeof c[k]==="string"&&c[k].trim())||!/^pyfc-[0-9]+$/.test(c.id))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
+    if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","topic","front","back","front_uk","back_uk"].every(k=>typeof c[k]==="string"&&c[k].trim())||!/^pyfc-[0-9]+$/.test(c.id))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
     cards=data;populateTopics();ready=true;start("due");
   }catch{message("Не вдалося завантажити картки","Перевір підключення до інтернету та повтори спробу.","Спробувати ще раз",init);}
 }

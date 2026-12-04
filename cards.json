@@ -3,120 +3,160 @@
     "id": "pyfc-001",
     "topic": "Big O",
     "front": "What does Big O describe?",
-    "back": "An asymptotic upper bound on how an algorithm's cost grows with input size."
+    "back": "An asymptotic upper bound on how an algorithm's cost grows with input size.",
+    "front_uk": "Що описує Big O?",
+    "back_uk": "Асимптотичну верхню межу зростання витрат алгоритму зі збільшенням розміру вхідних даних."
   },
   {
     "id": "pyfc-002",
     "topic": "Big O",
     "front": "What does n mean in a complexity estimate?",
-    "back": "The input size, such as the number of elements in a list."
+    "back": "The input size, such as the number of elements in a list.",
+    "front_uk": "Що означає n в оцінці складності?",
+    "back_uk": "Розмір вхідних даних, наприклад кількість елементів списку."
   },
   {
     "id": "pyfc-003",
     "topic": "Big O",
     "front": "Why is 1000n + 50 classified as O(n)?",
-    "back": "Constant factors and lower-order terms do not change the asymptotic growth rate."
+    "back": "Constant factors and lower-order terms do not change the asymptotic growth rate.",
+    "front_uk": "Чому 1000n + 50 належить до O(n)?",
+    "back_uk": "Сталі множники та доданки нижчого порядку не змінюють асимптотичної швидкості зростання."
   },
   {
     "id": "pyfc-004",
     "topic": "Big O",
     "front": "How do common complexity classes rank by increasing growth rate?",
-    "back": "O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ)."
+    "back": "O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ).",
+    "front_uk": "У якому порядку за зростанням розташовані поширені класи складності?",
+    "back_uk": "O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ)."
   },
   {
     "id": "pyfc-005",
     "topic": "Big O",
     "front": "Does better asymptotic complexity guarantee faster execution for every input size?",
-    "back": "No. Constant factors and other costs may dominate for small inputs."
+    "back": "No. Constant factors and other costs may dominate for small inputs.",
+    "front_uk": "Чи гарантує краща асимптотична складність швидше виконання для будь-якого розміру вхідних даних?",
+    "back_uk": "Ні. Для малих вхідних даних сталі множники та інші витрати можуть переважати."
   },
   {
     "id": "pyfc-006",
     "topic": "Context managers",
     "front": "Which methods implement the context manager protocol?",
-    "back": "__enter__() enters the context; __exit__() handles exit and cleanup."
+    "back": "__enter__() enters the context; __exit__() handles exit and cleanup.",
+    "front_uk": "Які методи реалізують протокол контекстного менеджера?",
+    "back_uk": "__enter__() виконує вхід у контекст; __exit__() обробляє вихід і звільнення ресурсів."
   },
   {
     "id": "pyfc-007",
     "topic": "Context managers",
     "front": "What happens when __exit__() returns a truthy value after an exception?",
-    "back": "The exception is suppressed. Execution continues after the with block."
+    "back": "The exception is suppressed. Execution continues after the with block.",
+    "front_uk": "Що відбувається, коли __exit__() повертає truthy-значення після виникнення винятку?",
+    "back_uk": "Виняток пригнічується. Виконання продовжується після блоку with."
   },
   {
     "id": "pyfc-008",
     "topic": "Iterators",
     "front": "How does an iterable differ from an iterator?",
-    "back": "An iterable can provide an iterator. An iterator yields successive items and tracks its position."
+    "back": "An iterable can provide an iterator. An iterator yields successive items and tracks its position.",
+    "front_uk": "Чим iterable відрізняється від iterator?",
+    "back_uk": "Iterable може надати ітератор. Ітератор послідовно повертає елементи та зберігає поточну позицію."
   },
   {
     "id": "pyfc-009",
     "topic": "Iterators",
     "front": "What does iter(iterator) return?",
-    "back": "The same iterator, without resetting its position."
+    "back": "The same iterator, without resetting its position.",
+    "front_uk": "Що повертає iter(iterator)?",
+    "back_uk": "Той самий ітератор, не скидаючи його поточну позицію."
   },
   {
     "id": "pyfc-010",
     "topic": "Generators",
     "front": "What happens when a generator reaches yield?",
-    "back": "It produces a value and suspends execution, preserving its state."
+    "back": "It produces a value and suspends execution, preserving its state.",
+    "front_uk": "Що відбувається, коли генератор доходить до yield?",
+    "back_uk": "Він повертає чергове значення та призупиняє виконання, зберігаючи свій стан."
   },
   {
     "id": "pyfc-011",
     "topic": "Generators",
     "front": "Does a generator expression automatically make its input collection lazy?",
-    "back": "No. It generates results lazily; an already-created input collection still occupies memory."
+    "back": "No. It generates results lazily; an already-created input collection still occupies memory.",
+    "front_uk": "Чи робить генераторний вираз вхідну колекцію автоматично лінивою (lazy)?",
+    "back_uk": "Ні. Він генерує результати ліниво, але вже створена вхідна колекція й надалі займає пам’ять."
   },
   {
     "id": "pyfc-012",
     "topic": "Exceptions",
     "front": "Which except handler runs when several handlers match?",
-    "back": "The first matching handler in source order."
+    "back": "The first matching handler in source order.",
+    "front_uk": "Який блок except виконується, якщо підходять кілька обробників?",
+    "back_uk": "Перший відповідний обробник у порядку їх розташування в коді."
   },
   {
     "id": "pyfc-013",
     "topic": "Exceptions",
     "front": "When does the else block of try/except run?",
-    "back": "When try completes normally, without an exception or an early control-flow exit."
+    "back": "When try completes normally, without an exception or an early control-flow exit.",
+    "front_uk": "Коли виконується блок else конструкції try/except?",
+    "back_uk": "Коли блок try завершується нормально, без винятку або дострокового виходу з потоку виконання."
   },
   {
     "id": "pyfc-014",
     "topic": "Exceptions",
     "front": "Why is returning from a finally block dangerous?",
-    "back": "It can override an earlier return value or suppress a pending exception."
+    "back": "It can override an earlier return value or suppress a pending exception.",
+    "front_uk": "Чому return у блоці finally небезпечний?",
+    "back_uk": "Він може перевизначити попереднє повернене значення або пригнітити виняток, який ще обробляється."
   },
   {
     "id": "pyfc-015",
     "topic": "Objects and copying",
     "front": "What does a shallow copy share with the original?",
-    "back": "References to nested objects; the outer container is new."
+    "back": "References to nested objects; the outer container is new.",
+    "front_uk": "Що поверхнева копія (shallow copy) має спільного з оригіналом?",
+    "back_uk": "Посилання на вкладені об’єкти; зовнішній контейнер є новим."
   },
   {
     "id": "pyfc-016",
     "topic": "Functions",
     "front": "When are default parameter values evaluated?",
-    "back": "When the function is defined, not on each call."
+    "back": "When the function is defined, not on each call.",
+    "front_uk": "Коли обчислюються значення параметрів за замовчуванням?",
+    "back_uk": "Під час визначення функції, а не під час кожного виклику."
   },
   {
     "id": "pyfc-017",
     "topic": "Functions",
     "front": "What do *args and **kwargs collect in a function definition?",
-    "back": "*args collects extra positional arguments in a tuple; **kwargs collects extra keyword arguments in a dict."
+    "back": "*args collects extra positional arguments in a tuple; **kwargs collects extra keyword arguments in a dict.",
+    "front_uk": "Що збирають *args та **kwargs у визначенні функції?",
+    "back_uk": "*args збирає додаткові позиційні аргументи в tuple; **kwargs збирає додаткові іменовані аргументи в dict."
   },
   {
     "id": "pyfc-018",
     "topic": "Truthiness",
     "front": "Why can value or default produce an unexpected result when value is 0?",
-    "back": "0 is falsy, so or returns the default even though 0 may be a valid value."
+    "back": "0 is falsy, so or returns the default even though 0 may be a valid value.",
+    "front_uk": "Чому вираз value or default може дати неочікуваний результат, якщо value дорівнює 0?",
+    "back_uk": "0 є falsy-значенням, тому or повертає default, хоча 0 може бути допустимим значенням."
   },
   {
     "id": "pyfc-019",
     "topic": "Closures",
     "front": "What is late binding in a closure?",
-    "back": "A captured variable is looked up when the function is called, not when it is created."
+    "back": "A captured variable is looked up when the function is called, not when it is created.",
+    "front_uk": "Що таке пізнє зв’язування (late binding) у замиканні?",
+    "back_uk": "Значення захопленої змінної визначається під час виклику функції, а не під час її створення."
   },
   {
     "id": "pyfc-020",
     "topic": "Classes",
     "front": "What happens when an instance assigns to an ordinary class attribute name?",
-    "back": "It normally creates or updates an instance attribute that shadows the class attribute."
+    "back": "It normally creates or updates an instance attribute that shadows the class attribute.",
+    "front_uk": "Що відбувається при присвоєнні через екземпляр за ім’ям звичайного атрибута класу?",
+    "back_uk": "Зазвичай створюється або оновлюється атрибут екземпляра, який затінює атрибут класу."
   }
 ]

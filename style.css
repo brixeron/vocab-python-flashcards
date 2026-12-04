@@ -75,3 +75,12 @@ footer{margin:0;align-items:center;gap:8px;flex-shrink:0;line-height:1.3}
 .card-text .code-block{display:block;white-space:pre-wrap;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:10px;margin:8px 0;overflow-wrap:anywhere}
 .flashcard{max-height:none;flex:1 0 auto}
 #topic{text-align:right;overflow-wrap:anywhere}
+
+/* v1.1: both languages on the same side of one card. */
+.card-text{width:100%;display:flex;flex-direction:column;gap:14px;font-size:clamp(18px,4.7vw,23px)}
+.flashcard[aria-pressed=true] .card-text{font-size:clamp(16px,4.2vw,21px)}
+.card-language{display:flex;flex-direction:column;gap:6px;min-width:0}
+.card-language+.card-language{border-top:1px solid var(--line);padding-top:12px}
+.language-label{font-size:10px;letter-spacing:.13em;font-weight:800;color:var(--muted);line-height:1.2}
+.language-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.4}
+.flashcard{flex-shrink:0}
