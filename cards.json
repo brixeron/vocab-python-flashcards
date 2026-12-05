@@ -286,5 +286,37 @@
     "back": "Yes. The return expression is evaluated before finally, but the function exits after finally.",
     "front_uk": "Чи може finally змінити об’єкт, уже вибраний інструкцією return?",
     "back_uk": "Так. Вираз return обчислюється до finally, але вихід із функції відбувається після finally."
+  },
+  {
+    "id": "pyfc-037",
+    "topic": "Generators",
+    "front": "Can an exhausted generator be restarted by iterating over it again?",
+    "back": "No. It stays exhausted; create a new generator for another traversal.",
+    "front_uk": "Чи можна повторним обходом перезапустити вичерпаний генератор?",
+    "back_uk": "Ні. Він залишається вичерпаним; для нового обходу створи новий генератор."
+  },
+  {
+    "id": "pyfc-038",
+    "topic": "Hashability",
+    "front": "Does overriding __hash__ require overriding __eq__?",
+    "back": "No. The existing equality method may be retained if the hash contract is respected.",
+    "front_uk": "Чи обов’язково перевизначати __eq__ при перевизначенні __hash__?",
+    "back_uk": "Ні. Можна залишити наявний метод рівності, якщо дотримано контракт хешування."
+  },
+  {
+    "id": "pyfc-039",
+    "topic": "Hashability",
+    "front": "What happens if a class defines __eq__ but not __hash__?",
+    "back": "Python sets __hash__ to None, making its instances unhashable by default.",
+    "front_uk": "Що станеться, якщо клас визначає __eq__, але не __hash__?",
+    "back_uk": "Python встановлює __hash__ = None, тому екземпляри за замовчуванням нехешовані."
+  },
+  {
+    "id": "pyfc-040",
+    "topic": "Objects and copying",
+    "front": "How does shallow immutability differ from deep immutability?",
+    "back": "A shallowly immutable container fixes its references; deep immutability also excludes mutable nested state.",
+    "front_uk": "Чим поверхнева незмінюваність відрізняється від глибокої?",
+    "back_uk": "У поверхнево незмінюваного контейнера посилання незмінні; глибока незмінюваність виключає також змінюваний вкладений стан."
   }
 ]
