@@ -326,5 +326,13 @@
     "back": "Best case O(1): the first item matches. Worst case O(n): the last item matches or no item matches.",
     "front_uk": "Яка часова складність лінійного пошуку з раннім виходом у найкращому та найгіршому випадках?",
     "back_uk": "Найкращий випадок O(1): збігається перший елемент. Найгірший O(n): збігається останній елемент або збігів немає."
+  },
+  {
+    "id": "pyfc-042",
+    "topic": "Big O",
+    "front": "What is the time complexity of two fully nested loops over independent input sizes n and m?",
+    "back": "O(n*m). It is quadratic in n if m grows proportionally to n; independent input sizes must not be silently treated as equal.",
+    "front_uk": "Яка часова складність двох повністю вкладених циклів із незалежними розмірами входів n та m?",
+    "back_uk": "O(n*m). Вона квадратична відносно n, якщо m зростає пропорційно n; незалежні розміри входів не можна безпідставно прирівнювати."
   }
 ]
