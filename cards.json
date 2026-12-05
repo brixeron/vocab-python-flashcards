@@ -342,5 +342,13 @@
     "back": "bool is a subclass of int. 1 == True, and their hashes are equal. Equal hashable keys refer to the same dict entry.",
     "front_uk": "Чому 1 і True є одним ключем словника?",
     "back_uk": "bool є підкласом int. 1 == True, а їхні хеші однакові. Рівні хешовані ключі відповідають одному запису dict."
+  },
+  {
+    "id": "pyfc-044",
+    "topic": "Hashability",
+    "front": "Does set.add() replace an existing equal element?",
+    "back": "No. Adding an equal element to a set leaves the existing element unchanged. A dict assignment to an equal key updates its associated value.",
+    "front_uk": "Чи замінює set.add() наявний рівний елемент?",
+    "back_uk": "Ні. Додавання рівного елемента до set залишає наявний елемент без змін. Присвоєння за рівним ключем dict оновлює відповідне значення."
   }
 ]
