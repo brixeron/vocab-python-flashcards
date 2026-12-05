@@ -334,5 +334,13 @@
     "back": "O(n*m). It is quadratic in n if m grows proportionally to n; independent input sizes must not be silently treated as equal.",
     "front_uk": "Яка часова складність двох повністю вкладених циклів із незалежними розмірами входів n та m?",
     "back_uk": "O(n*m). Вона квадратична відносно n, якщо m зростає пропорційно n; незалежні розміри входів не можна безпідставно прирівнювати."
+  },
+  {
+    "id": "pyfc-043",
+    "topic": "Hashability",
+    "front": "Why do 1 and True act as the same dictionary key?",
+    "back": "bool is a subclass of int. 1 == True, and their hashes are equal. Equal hashable keys refer to the same dict entry.",
+    "front_uk": "Чому 1 і True є одним ключем словника?",
+    "back_uk": "bool є підкласом int. 1 == True, а їхні хеші однакові. Рівні хешовані ключі відповідають одному запису dict."
   }
 ]
