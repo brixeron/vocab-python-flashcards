@@ -350,5 +350,29 @@
     "back": "No. Adding an equal element to a set leaves the existing element unchanged. A dict assignment to an equal key updates its associated value.",
     "front_uk": "Чи замінює set.add() наявний рівний елемент?",
     "back_uk": "Ні. Додавання рівного елемента до set залишає наявний елемент без змін. Присвоєння за рівним ключем dict оновлює відповідне значення."
+  },
+  {
+    "id": "pyfc-045",
+    "topic": "Big O",
+    "front": "What is the time complexity of two consecutive full loops over independent inputs of sizes n and m?",
+    "back": "O(n + m). If N denotes the combined input size n + m, this is O(N). Do not silently drop either independent variable.",
+    "front_uk": "Яка часова складність двох послідовних повних циклів по незалежних входах розмірів n та m?",
+    "back_uk": "O(n + m). Якщо N — загальний розмір входу n + m, це O(N). Не можна безпідставно відкидати одну з незалежних змінних."
+  },
+  {
+    "id": "pyfc-046",
+    "topic": "Frequency Counter",
+    "front": "What is the frequency counter pattern?",
+    "back": "Use a mapping from each distinct item to its occurrence count. It allows comparing or aggregating counts without repeatedly scanning the input.",
+    "front_uk": "Що таке алгоритмічний патерн Frequency Counter?",
+    "back_uk": "Використання словника, що зіставляє кожному унікальному елементу кількість його появ. Це дозволяє порівнювати або підсумовувати кількості без повторного обходу входу."
+  },
+  {
+    "id": "pyfc-047",
+    "topic": "Frequency Counter",
+    "front": "How much extra space does a frequency dictionary for n items use?",
+    "back": "O(u), where u is the number of distinct items; O(n) in the worst case when all items are distinct.",
+    "front_uk": "Скільки додаткової пам’яті займає словник частот для n елементів?",
+    "back_uk": "O(u), де u — кількість унікальних елементів; O(n) у найгіршому випадку, коли всі елементи різні."
   }
 ]
