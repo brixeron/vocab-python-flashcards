@@ -318,5 +318,13 @@
     "back": "A shallowly immutable container fixes its references; deep immutability also excludes mutable nested state.",
     "front_uk": "Чим поверхнева незмінюваність відрізняється від глибокої?",
     "back_uk": "У поверхнево незмінюваного контейнера посилання незмінні; глибока незмінюваність виключає також змінюваний вкладений стан."
+  },
+  {
+    "id": "pyfc-041",
+    "topic": "Big O",
+    "front": "What are the best-case and worst-case time complexities of linear search with early exit?",
+    "back": "Best case O(1): the first item matches. Worst case O(n): the last item matches or no item matches.",
+    "front_uk": "Яка часова складність лінійного пошуку з раннім виходом у найкращому та найгіршому випадках?",
+    "back_uk": "Найкращий випадок O(1): збігається перший елемент. Найгірший O(n): збігається останній елемент або збігів немає."
   }
 ]
