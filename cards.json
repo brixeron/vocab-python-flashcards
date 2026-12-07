@@ -374,5 +374,13 @@
     "back": "O(u), where u is the number of distinct items; O(n) in the worst case when all items are distinct.",
     "front_uk": "Скільки додаткової пам’яті займає словник частот для n елементів?",
     "back_uk": "O(u), де u — кількість унікальних елементів; O(n) у найгіршому випадку, коли всі елементи різні."
+  },
+  {
+    "id": "pyfc-048",
+    "topic": "Hashability",
+    "front": "Does assigning a value to an equal dictionary key replace the original key object?",
+    "back": "No. It updates the value and retains the original key object. For example, after d = {1.0: 'A'}; d[1] = 'B', the stored key is still a float.",
+    "front_uk": "Чи замінює присвоєння за рівним ключем словника початковий об’єкт ключа?",
+    "back_uk": "Ні. Воно оновлює значення та зберігає початковий об’єкт ключа. Наприклад, після d = {1.0: 'A'}; d[1] = 'B' збережений ключ досі має тип float."
   }
 ]
