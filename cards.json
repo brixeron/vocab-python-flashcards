@@ -414,5 +414,13 @@
     "back": "A chain of generators in which the output of one becomes the input of the next. Lazy processing avoids intermediate collections; the pipeline is consumed only once.",
     "front_uk": "Що таке генераторний конвеєр і яке його основне обмеження?",
     "back_uk": "Ланцюжок генераторів, у якому результат одного є входом наступного. Лінива обробка дозволяє уникнути проміжних колекцій; конвеєр можна спожити лише один раз."
+  },
+  {
+    "id": "pyfc-053",
+    "topic": "File I/O",
+    "front": "How do the r, w and a file modes differ when a file exists or is missing?",
+    "back": "r opens for reading and raises an exception if the file is missing. w truncates an existing file or creates a new one. a appends to an existing file or creates a new one.",
+    "front_uk": "Чим відрізняються файлові режими r, w та a для наявного й відсутнього файлу?",
+    "back_uk": "r відкриває для читання та спричиняє виняток, якщо файлу немає. w очищає наявний файл або створює новий. a дописує в кінець наявного файлу або створює новий."
   }
 ]
