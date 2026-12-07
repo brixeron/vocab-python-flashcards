@@ -398,5 +398,13 @@
     "back": "Closures from the same call to an outer function can share the same captured binding. Separate calls normally create separate local bindings, even when their initial values are equal.",
     "front_uk": "Коли замикання спільно використовують захоплену змінну, а коли їхні стани незалежні?",
     "back_uk": "Замикання з одного виклику зовнішньої функції можуть використовувати спільну прив’язку. Окремі виклики зазвичай створюють окремі локальні прив’язки, навіть якщо початкові значення однакові."
+  },
+  {
+    "id": "pyfc-051",
+    "topic": "Comprehensions",
+    "front": "How do consecutive for clauses differ from a nested list comprehension when processing rows?",
+    "back": "[x for row in rows for x in row] produces one flat list; [[x for x in row] for row in rows] produces a separate inner list for each row.",
+    "front_uk": "Чим відрізняються послідовні for і вкладений list comprehension при обробці рядків?",
+    "back_uk": "[x for row in rows for x in row] створює один плоский список; [[x for x in row] for row in rows] створює окремий внутрішній список для кожного рядка."
   }
 ]
