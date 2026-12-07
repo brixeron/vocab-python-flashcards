@@ -390,5 +390,13 @@
     "back": "It retains its local variables and execution position, including the progress of its loop. Each new generator has its own execution state.",
     "front_uk": "Який стан зберігає призупинений генератор між викликами next()?",
     "back_uk": "Він зберігає локальні змінні та позицію виконання, зокрема стан обходу циклу. Кожен новий генератор має власний стан виконання."
+  },
+  {
+    "id": "pyfc-050",
+    "topic": "Closures",
+    "front": "When do closures share a captured variable, and when are their states independent?",
+    "back": "Closures from the same call to an outer function can share the same captured binding. Separate calls normally create separate local bindings, even when their initial values are equal.",
+    "front_uk": "Коли замикання спільно використовують захоплену змінну, а коли їхні стани незалежні?",
+    "back_uk": "Замикання з одного виклику зовнішньої функції можуть використовувати спільну прив’язку. Окремі виклики зазвичай створюють окремі локальні прив’язки, навіть якщо початкові значення однакові."
   }
 ]
