@@ -430,5 +430,13 @@
     "back": "Iterate directly: for line in f. Unlike read() or readlines(), iteration does not materialize the entire remaining file. Use line.strip() to test whether a line contains non-whitespace characters.",
     "front_uk": "Як обробляти великий текстовий файл рядок за рядком без повного завантаження в пам’ять?",
     "back_uk": "Ітеруй безпосередньо: for line in f. На відміну від read() або readlines(), ітерація не матеріалізує весь залишок файлу. Використовуй line.strip(), щоб перевірити наявність непробільних символів."
+  },
+  {
+    "id": "pyfc-055",
+    "topic": "File I/O",
+    "front": "Does str.strip() modify the original string? How do you check a prefix after trimming whitespace?",
+    "back": "No. Strings are immutable; strip() returns a string with leading and trailing whitespace removed. Use line.strip().startswith('ERROR:') or store the stripped result first.",
+    "front_uk": "Чи змінює str.strip() початковий рядок? Як перевірити префікс після очищення пробілів?",
+    "back_uk": "Ні. Рядки незмінні; strip() повертає рядок без початкових і кінцевих пробільних символів. Використай line.strip().startswith('ERROR:') або спочатку збережи очищений результат."
   }
 ]
