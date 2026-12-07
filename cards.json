@@ -438,5 +438,13 @@
     "back": "No. Strings are immutable; strip() returns a string with leading and trailing whitespace removed. Use line.strip().startswith('ERROR:') or store the stripped result first.",
     "front_uk": "Чи змінює str.strip() початковий рядок? Як перевірити префікс після очищення пробілів?",
     "back_uk": "Ні. Рядки незмінні; strip() повертає рядок без початкових і кінцевих пробільних символів. Використай line.strip().startswith('ERROR:') або спочатку збережи очищений результат."
+  },
+  {
+    "id": "pyfc-056",
+    "topic": "Frequency Counter",
+    "front": "How does defaultdict(int) help count frequencies, and how does [] differ from get() for missing keys?",
+    "back": "counts = defaultdict(int); counts[item] += 1. Accessing a missing key with [] calls the factory int(), inserts 0, and returns it. get() does not call the factory or insert a missing key.",
+    "front_uk": "Як defaultdict(int) допомагає підраховувати частоти та чим [] відрізняється від get() для відсутнього ключа?",
+    "back_uk": "counts = defaultdict(int); counts[item] += 1. Звернення через [] до відсутнього ключа викликає фабрику int(), вставляє 0 і повертає його. get() не викликає фабрику та не вставляє відсутній ключ."
   }
 ]
