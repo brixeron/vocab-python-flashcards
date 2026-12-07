@@ -422,5 +422,13 @@
     "back": "r opens for reading and raises an exception if the file is missing. w truncates an existing file or creates a new one. a appends to an existing file or creates a new one.",
     "front_uk": "Чим відрізняються файлові режими r, w та a для наявного й відсутнього файлу?",
     "back_uk": "r відкриває для читання та спричиняє виняток, якщо файлу немає. w очищає наявний файл або створює новий. a дописує в кінець наявного файлу або створює новий."
+  },
+  {
+    "id": "pyfc-054",
+    "topic": "File I/O",
+    "front": "How can you process a large text file line by line without loading it all into memory?",
+    "back": "Iterate directly: for line in f. Unlike read() or readlines(), iteration does not materialize the entire remaining file. Use line.strip() to test whether a line contains non-whitespace characters.",
+    "front_uk": "Як обробляти великий текстовий файл рядок за рядком без повного завантаження в пам’ять?",
+    "back_uk": "Ітеруй безпосередньо: for line in f. На відміну від read() або readlines(), ітерація не матеріалізує весь залишок файлу. Використовуй line.strip(), щоб перевірити наявність непробільних символів."
   }
 ]
