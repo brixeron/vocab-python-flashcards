@@ -462,5 +462,21 @@
     "back": "They advance the same iterator and share its remaining items. Iterating over a list separately in each generator expression creates independent iterators without copying the list.",
     "front_uk": "Чому два генераторні вирази, що споживають один ітератор, можуть заважати один одному?",
     "back_uk": "Вони просувають той самий ітератор і ділять його решту елементів. Окремий обхід списку в кожному генераторному виразі створює незалежні ітератори без копіювання списку."
+  },
+  {
+    "id": "pyfc-059",
+    "topic": "Modules and imports",
+    "front": "What is bound by import module, and what does sys.modules store?",
+    "back": "The name is bound to the module object. sys.modules is a dictionary mapping module names to cached module objects, not to their namespace dictionaries.",
+    "front_uk": "До чого прив’язується ім’я при import module і що зберігає sys.modules?",
+    "back_uk": "Ім’я прив’язується до об’єкта модуля. sys.modules — словник, що зіставляє імена модулів із кешованими об’єктами модулів, а не зі словниками їхніх просторів імен."
+  },
+  {
+    "id": "pyfc-060",
+    "topic": "Modules and imports",
+    "front": "Does from module import name track later reassignments of the module attribute?",
+    "back": "No. It binds a separate name to the current object, without copying it. Mutation of a shared mutable object is visible through both names, but rebinding either name does not rebind the other.",
+    "front_uk": "Чи відстежує from module import name подальші переприсвоєння атрибута модуля?",
+    "back_uk": "Ні. Імпорт створює окрему прив’язку до поточного об’єкта без копіювання. Мутацію спільного змінюваного об’єкта видно через обидва імені, але переприв’язування одного імені не змінює іншого."
   }
 ]
