@@ -494,5 +494,21 @@
     "back": "Count all frequencies in an insertion-ordered dict. Iterate over its items and update the best item only when count > max_count, not >=. This keeps the first item when counts tie.",
     "front_uk": "Як повернути елемент із найранішою першою появою, якщо кілька елементів мають однакову максимальну частоту?",
     "back_uk": "Підрахуй усі частоти у словнику, що зберігає порядок вставки. Перебирай items() та оновлюй найкращий елемент лише за count > max_count, а не >=. При рівних частотах залишиться перший елемент."
+  },
+  {
+    "id": "pyfc-063",
+    "topic": "Big O",
+    "front": "What is the worst-case time complexity of checking membership in a growing list once per loop iteration?",
+    "back": "O(n²): linear membership checks over lists of lengths 0, 1, …, n−1 sum to n(n−1)/2 comparisons. A set can reduce the expected total to O(n).",
+    "front_uk": "Яка часова складність у найгіршому випадку, якщо на кожній ітерації перевіряти членство в списку, що зростає?",
+    "back_uk": "O(n²): лінійні перевірки у списках довжини 0, 1, …, n−1 сумарно дають n(n−1)/2 порівнянь. Множина може зменшити очікувану загальну складність до O(n)."
+  },
+  {
+    "id": "pyfc-064",
+    "topic": "Hash Set",
+    "front": "Why must you check for a complement before adding the current item (or its complement) in a one-pass pair-sum algorithm?",
+    "back": "To ensure a match comes from an earlier index. Adding first could let a value equal to target / 2 match itself, even if it occurs only once.",
+    "front_uk": "Чому в однохідному алгоритмі пошуку пари із заданою сумою потрібно перевіряти доповнення перед додаванням поточного елемента (або його доповнення)?",
+    "back_uk": "Щоб збіг походив із попереднього індексу. Якщо спочатку додати елемент, значення target / 2 може утворити пару саме із собою, навіть коли зустрічається лише один раз."
   }
 ]
