@@ -486,5 +486,13 @@
     "back": "Use Counter.total += 1. For an ordinary integer class attribute, self.total += 1 creates or updates an instance attribute; bare total += 1 treats total as a local name and fails if it has no local value.",
     "front_uk": "Як метод екземпляра може збільшити лічильник, спільний для всіх екземплярів класу Counter?",
     "back_uk": "Використати Counter.total += 1. Для звичайного цілочисельного атрибута класу self.total += 1 створює або оновлює атрибут екземпляра; total += 1 без уточнення вважає total локальним іменем і спричиняє помилку, якщо локального значення немає."
+  },
+  {
+    "id": "pyfc-062",
+    "topic": "Frequency Counter",
+    "front": "How can you return the earliest item among items tied for maximum frequency?",
+    "back": "Count all frequencies in an insertion-ordered dict. Iterate over its items and update the best item only when count > max_count, not >=. This keeps the first item when counts tie.",
+    "front_uk": "Як повернути елемент із найранішою першою появою, якщо кілька елементів мають однакову максимальну частоту?",
+    "back_uk": "Підрахуй усі частоти у словнику, що зберігає порядок вставки. Перебирай items() та оновлюй найкращий елемент лише за count > max_count, а не >=. При рівних частотах залишиться перший елемент."
   }
 ]
