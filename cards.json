@@ -478,5 +478,13 @@
     "back": "No. It binds a separate name to the current object, without copying it. Mutation of a shared mutable object is visible through both names, but rebinding either name does not rebind the other.",
     "front_uk": "Чи відстежує from module import name подальші переприсвоєння атрибута модуля?",
     "back_uk": "Ні. Імпорт створює окрему прив’язку до поточного об’єкта без копіювання. Мутацію спільного змінюваного об’єкта видно через обидва імені, але переприв’язування одного імені не змінює іншого."
+  },
+  {
+    "id": "pyfc-061",
+    "topic": "Classes",
+    "front": "How can an instance method increment a counter shared by all instances of a class Counter?",
+    "back": "Use Counter.total += 1. For an ordinary integer class attribute, self.total += 1 creates or updates an instance attribute; bare total += 1 treats total as a local name and fails if it has no local value.",
+    "front_uk": "Як метод екземпляра може збільшити лічильник, спільний для всіх екземплярів класу Counter?",
+    "back_uk": "Використати Counter.total += 1. Для звичайного цілочисельного атрибута класу self.total += 1 створює або оновлює атрибут екземпляра; total += 1 без уточнення вважає total локальним іменем і спричиняє помилку, якщо локального значення немає."
   }
 ]
