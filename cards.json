@@ -510,5 +510,13 @@
     "back": "To ensure a match comes from an earlier index. Adding first could let a value equal to target / 2 match itself, even if it occurs only once.",
     "front_uk": "Чому в однохідному алгоритмі пошуку пари із заданою сумою потрібно перевіряти доповнення перед додаванням поточного елемента (або його доповнення)?",
     "back_uk": "Щоб збіг походив із попереднього індексу. Якщо спочатку додати елемент, значення target / 2 може утворити пару саме із собою, навіть коли зустрічається лише один раз."
+  },
+  {
+    "id": "pyfc-065",
+    "topic": "Two Pointers",
+    "front": "How can two pointers check whether a string is a palindrome in O(1) extra space?",
+    "back": "Start at opposite ends. Compare the characters and move both indices inward until left >= right. Return False on a mismatch. At most floor(n/2) pairs are checked, so time is O(n).",
+    "front_uk": "Як два вказівники дозволяють перевірити паліндром за O(1) додаткової пам’яті?",
+    "back_uk": "Почни з протилежних країв. Порівнюй символи та рухай обидва індекси до середини, доки left >= right. При розбіжності поверни False. Перевіряється не більше n//2 пар, тому час O(n)."
   }
 ]
