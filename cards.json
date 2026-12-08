@@ -446,5 +446,13 @@
     "back": "counts = defaultdict(int); counts[item] += 1. Accessing a missing key with [] calls the factory int(), inserts 0, and returns it. get() does not call the factory or insert a missing key.",
     "front_uk": "Як defaultdict(int) допомагає підраховувати частоти та чим [] відрізняється від get() для відсутнього ключа?",
     "back_uk": "counts = defaultdict(int); counts[item] += 1. Звернення через [] до відсутнього ключа викликає фабрику int(), вставляє 0 і повертає його. get() не викликає фабрику та не вставляє відсутній ключ."
+  },
+  {
+    "id": "pyfc-057",
+    "topic": "Objects and copying",
+    "front": "How does assigning to a full list slice differ from rebinding a name?",
+    "back": "items[:] = values mutates the existing list without changing its identity; other aliases see the change. items = values rebinds the name to another object without changing the original list.",
+    "front_uk": "Чим присвоєння повному зрізу списку відрізняється від переприв'язування імені?",
+    "back_uk": "items[:] = values мутує наявний список без зміни його ідентичності; інші прив'язки бачать зміни. items = values переприв'язує ім'я до іншого об'єкта, не змінюючи початковий список."
   }
 ]
