@@ -454,5 +454,13 @@
     "back": "items[:] = values mutates the existing list without changing its identity; other aliases see the change. items = values rebinds the name to another object without changing the original list.",
     "front_uk": "Чим присвоєння повному зрізу списку відрізняється від переприв'язування імені?",
     "back_uk": "items[:] = values мутує наявний список без зміни його ідентичності; інші прив'язки бачать зміни. items = values переприв'язує ім'я до іншого об'єкта, не змінюючи початковий список."
+  },
+  {
+    "id": "pyfc-058",
+    "topic": "Generators",
+    "front": "Why can two generator expressions consuming one iterator interfere with each other?",
+    "back": "They advance the same iterator and share its remaining items. Iterating over a list separately in each generator expression creates independent iterators without copying the list.",
+    "front_uk": "Чому два генераторні вирази, що споживають один ітератор, можуть заважати один одному?",
+    "back_uk": "Вони просувають той самий ітератор і ділять його решту елементів. Окремий обхід списку в кожному генераторному виразі створює незалежні ітератори без копіювання списку."
   }
 ]
