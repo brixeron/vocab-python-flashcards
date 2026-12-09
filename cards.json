@@ -582,5 +582,13 @@
     "back": "If the sum is below target, the left element cannot pair with any remaining element to reach target: even the largest is too small. Move left forward. If the sum is above target, the right element cannot pair with any remaining element: even the smallest gives too much. Move right backward. At most n−1 iterations; O(n) time and O(1) extra space.",
     "front_uk": "Чому у Two Sum на відсортованому списку можна відкидати один крайній елемент на кожному кроці?",
     "back_uk": "Якщо сума менша за target, лівий елемент не утворить потрібної суми з жодним доступним елементом: навіть найбільший дає замалу суму. Збільш left. Якщо сума більша за target, навіть найменший доступний елемент у парі з правим дає завелику суму. Зменш right. Не більше n−1 ітерацій; час O(n), додаткова пам’ять O(1)."
+  },
+  {
+    "id": "pyfc-074",
+    "topic": "Two Pointers",
+    "front": "How do read/write pointers move missing values to the end in place while preserving order?",
+    "back": "Read scans every element. Write marks the next position for a retained element. Swap when read finds a retained element, then advance write. The processed prefix before write contains retained elements in original order; the processed gap contains missing values. Time O(n), auxiliary space O(1).",
+    "front_uk": "Як read/write вказівники переміщують пропущені значення в кінець на місці, зберігаючи порядок?",
+    "back_uk": "Read перебирає всі елементи. Write позначає наступну позицію для елемента, який зберігаємо. Знайшовши такий елемент, обміняй його з елементом у позиції write і збільш write. Оброблений префікс перед write містить збережені елементи в початковому порядку, а оброблений проміжок — пропущені значення. Час O(n), додаткова пам’ять O(1)."
   }
 ]
