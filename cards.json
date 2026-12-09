@@ -574,5 +574,13 @@
     "back": "read() and readline() return an empty string, readlines() returns an empty list, and iteration stops. For a seekable file, seek(0) moves the position back to the beginning.",
     "front_uk": "Що повертають методи читання текстового файлу наприкінці файлу та як прочитати його з початку?",
     "back_uk": "read() і readline() повертають порожній рядок, readlines() — порожній список, а ітерація завершується. Для файлу, що підтримує позиціонування, seek(0) повертає позицію на початок."
+  },
+  {
+    "id": "pyfc-073",
+    "topic": "Two Pointers",
+    "front": "Why can Two Sum on a sorted list discard one endpoint at each step?",
+    "back": "If the sum is below target, the left element cannot pair with any remaining element to reach target: even the largest is too small. Move left forward. If the sum is above target, the right element cannot pair with any remaining element: even the smallest gives too much. Move right backward. At most n−1 iterations; O(n) time and O(1) extra space.",
+    "front_uk": "Чому у Two Sum на відсортованому списку можна відкидати один крайній елемент на кожному кроці?",
+    "back_uk": "Якщо сума менша за target, лівий елемент не утворить потрібної суми з жодним доступним елементом: навіть найбільший дає замалу суму. Збільш left. Якщо сума більша за target, навіть найменший доступний елемент у парі з правим дає завелику суму. Зменш right. Не більше n−1 ітерацій; час O(n), додаткова пам’ять O(1)."
   }
 ]
