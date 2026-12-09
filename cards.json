@@ -558,5 +558,21 @@
     "back": "Use tuple(items) when order or duplicates matter. Use frozenset(items) when only distinct membership matters. Both are hashable when their elements are hashable.",
     "front_uk": "Коли список хешованих елементів варто перетворити на tuple, а не на frozenset для ключа словника?",
     "back_uk": "Використовуй tuple(items), якщо важливі порядок або повтори. Використовуй frozenset(items), якщо важлива лише належність різних елементів. Обидві колекції хешовані за умови хешованості елементів."
+  },
+  {
+    "id": "pyfc-071",
+    "topic": "File I/O",
+    "front": "How do read(), readline() and readlines() differ for a text file?",
+    "back": "Without size limits, read() returns the remaining text as str; readline() returns the next line as str; readlines() returns all remaining lines as list[str]. All start at the current file position.",
+    "front_uk": "Чим відрізняються read(), readline() та readlines() для текстового файлу?",
+    "back_uk": "Без обмеження розміру read() повертає решту тексту як str; readline() — наступний рядок як str; readlines() — усі решта рядків як list[str]. Усі читають із поточної позиції."
+  },
+  {
+    "id": "pyfc-072",
+    "topic": "File I/O",
+    "front": "What do text-file reading methods return at EOF, and how can you read from the beginning again?",
+    "back": "read() and readline() return an empty string, readlines() returns an empty list, and iteration stops. For a seekable file, seek(0) moves the position back to the beginning.",
+    "front_uk": "Що повертають методи читання текстового файлу наприкінці файлу та як прочитати його з початку?",
+    "back_uk": "read() і readline() повертають порожній рядок, readlines() — порожній список, а ітерація завершується. Для файлу, що підтримує позиціонування, seek(0) повертає позицію на початок."
   }
 ]
