@@ -534,5 +534,21 @@
     "back": "Open the source for reading and a different destination for writing in one with statement. Iterate through the source and immediately write each accepted line. Extra memory is proportional to the maximum line length, not the whole file.",
     "front_uk": "Як фільтрувати й копіювати великий текстовий файл без накопичення його рядків?",
     "back_uk": "Відкрий джерело для читання та інший файл для запису в одному with. Ітеруй по джерелу й одразу записуй кожен відібраний рядок. Додаткова пам’ять пропорційна максимальній довжині рядка, а не всьому файлу."
+  },
+  {
+    "id": "pyfc-068",
+    "topic": "Comprehensions",
+    "front": "Does a list comprehension's iteration variable overwrite an outer variable with the same name?",
+    "back": "No. In Python 3, comprehension iteration variables have an isolated scope. A regular for loop, in contrast, binds its target in the surrounding scope.",
+    "front_uk": "Чи переприв'язує змінна обходу list comprehension зовнішню змінну з таким самим іменем?",
+    "back_uk": "Ні. У Python 3 змінні обходу comprehension мають ізольовану область видимості. Звичайний цикл for, навпаки, прив'язує змінну обходу в навколишній області."
+  },
+  {
+    "id": "pyfc-069",
+    "topic": "Comprehensions",
+    "front": "When is the filter in [x for row in rows for x in row if condition(x)] evaluated?",
+    "back": "For each element x of each row, after x is bound and before it is added to the result. An empty row produces no inner iterations.",
+    "front_uk": "Коли перевіряється фільтр у [x for row in rows for x in row if condition(x)]?",
+    "back_uk": "Для кожного елемента x кожного рядка, після прив'язування x і до додавання його до результату. Порожній рядок не створює внутрішніх ітерацій."
   }
 ]
