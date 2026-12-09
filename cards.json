@@ -550,5 +550,13 @@
     "back": "For each element x of each row, after x is bound and before it is added to the result. An empty row produces no inner iterations.",
     "front_uk": "Коли перевіряється фільтр у [x for row in rows for x in row if condition(x)]?",
     "back_uk": "Для кожного елемента x кожного рядка, після прив'язування x і до додавання його до результату. Порожній рядок не створює внутрішніх ітерацій."
+  },
+  {
+    "id": "pyfc-070",
+    "topic": "Hashability",
+    "front": "When should you convert a list of hashable items to a tuple rather than a frozenset for a dictionary key?",
+    "back": "Use tuple(items) when order or duplicates matter. Use frozenset(items) when only distinct membership matters. Both are hashable when their elements are hashable.",
+    "front_uk": "Коли список хешованих елементів варто перетворити на tuple, а не на frozenset для ключа словника?",
+    "back_uk": "Використовуй tuple(items), якщо важливі порядок або повтори. Використовуй frozenset(items), якщо важлива лише належність різних елементів. Обидві колекції хешовані за умови хешованості елементів."
   }
 ]
