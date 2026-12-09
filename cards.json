@@ -518,5 +518,21 @@
     "back": "Start at opposite ends. Compare the characters and move both indices inward until left >= right. Return False on a mismatch. At most floor(n/2) pairs are checked, so time is O(n).",
     "front_uk": "Як два вказівники дозволяють перевірити паліндром за O(1) додаткової пам’яті?",
     "back_uk": "Почни з протилежних країв. Порівнюй символи та рухай обидва індекси до середини, доки left >= right. При розбіжності поверни False. Перевіряється не більше n//2 пар, тому час O(n)."
+  },
+  {
+    "id": "pyfc-066",
+    "topic": "File I/O",
+    "front": "Does a text file's write() method append a newline automatically?",
+    "back": "No. Write the newline explicitly, for example f.write(line + '\\n'). print(line, file=f) adds a newline by default.",
+    "front_uk": "Чи додає метод write() текстового файлу символ нового рядка автоматично?",
+    "back_uk": "Ні. Додай його явно, наприклад f.write(line + '\\n'). print(line, file=f) додає новий рядок за замовчуванням."
+  },
+  {
+    "id": "pyfc-067",
+    "topic": "File I/O",
+    "front": "How can you filter and copy a large text file without accumulating its lines?",
+    "back": "Open the source for reading and a different destination for writing in one with statement. Iterate through the source and immediately write each accepted line. Extra memory is proportional to the maximum line length, not the whole file.",
+    "front_uk": "Як фільтрувати й копіювати великий текстовий файл без накопичення його рядків?",
+    "back_uk": "Відкрий джерело для читання та інший файл для запису в одному with. Ітеруй по джерелу й одразу записуй кожен відібраний рядок. Додаткова пам’ять пропорційна максимальній довжині рядка, а не всьому файлу."
   }
 ]
