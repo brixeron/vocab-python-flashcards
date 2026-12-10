@@ -109,7 +109,7 @@ $("card").addEventListener("click",()=>{revealed=!revealed;render();});
 $("know").addEventListener("click",()=>rate(true));$("miss").addEventListener("click",()=>rate(false));
 async function init(){
   try{
-    const response=await fetch("./cards.json?v=35");if(!response.ok)throw Error("HTTP "+response.status);
+    const response=await fetch("./cards.json?v=36");if(!response.ok)throw Error("HTTP "+response.status);
     const data=await response.json();
     if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","topic","front","back","front_uk","back_uk"].every(k=>typeof c[k]==="string"&&c[k].trim())||!/^pyfc-[0-9]+$/.test(c.id))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
     cards=data;populateTopics();ready=true;start("due");

@@ -630,5 +630,21 @@
     "back": "When the inner iteration count grows or decreases by one per outer iteration, the total can be 1 + 2 + … + n = n(n+1)/2 (or 0 + … + n−1). There are n outer iterations and about n/2 inner iterations on average, so the time is O(n²), assuming constant work per inner iteration.",
     "front_uk": "Чому вкладені цикли з трикутною кількістю ітерацій мають часову складність O(n²)?",
     "back_uk": "Коли число внутрішніх ітерацій змінюється на одиницю, загальна кількість може становити 1 + 2 + … + n = n(n+1)/2 (або 0 + … + n−1). Є n зовнішніх ітерацій і приблизно n/2 внутрішніх у середньому, тому час O(n²) за сталої вартості тіла внутрішнього циклу."
+  },
+  {
+    "id": "pyfc-080",
+    "topic": "Inheritance",
+    "front": "Where is an instance attribute created by an inherited __init__ stored?",
+    "back": "On the new subclass instance itself. If the subclass defines no initializer, the inherited __init__ runs with the new instance as self. An assignment such as self.content = content creates an instance attribute, not a copied class attribute.",
+    "front_uk": "Де зберігається атрибут екземпляра, створений успадкованим __init__?",
+    "back_uk": "У самому новому екземплярі підкласу. Якщо підклас не визначає ініціалізатор, успадкований __init__ виконується з новим екземпляром як self. Присвоєння self.content = content створює атрибут екземпляра, а не копію атрибута класу."
+  },
+  {
+    "id": "pyfc-081",
+    "topic": "Strings",
+    "front": "How does str.split() differ from str.split(' ')?",
+    "back": "split() separates on runs of whitespace and omits empty tokens. split(' ') separates only on literal spaces and preserves empty tokens between consecutive separators. Use split() to count whitespace-separated words.",
+    "front_uk": "Чим str.split() відрізняється від str.split(' ')?",
+    "back_uk": "split() розділяє за послідовностями пробільних символів і не повертає порожні токени. split(' ') розділяє лише за звичайними пробілами та зберігає порожні токени між послідовними роздільниками. Для підрахунку слів, розділених пробільними символами, використовуй split()."
   }
 ]
