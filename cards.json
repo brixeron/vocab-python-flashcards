@@ -646,5 +646,13 @@
     "back": "split() separates on runs of whitespace and omits empty tokens. split(' ') separates only on literal spaces and preserves empty tokens between consecutive separators. Use split() to count whitespace-separated words.",
     "front_uk": "Чим str.split() відрізняється від str.split(' ')?",
     "back_uk": "split() розділяє за послідовностями пробільних символів і не повертає порожні токени. split(' ') розділяє лише за звичайними пробілами та зберігає порожні токени між послідовними роздільниками. Для підрахунку слів, розділених пробільними символами, використовуй split()."
+  },
+  {
+    "id": "pyfc-082",
+    "topic": "Async Python",
+    "front": "Why can await asyncio.sleep() allow other tasks to run while the awaiting coroutine still waits?",
+    "back": "asyncio.sleep() suspends the awaiting coroutine without blocking the event-loop thread. Other scheduled tasks can run. Within that coroutine, statements after the await execute only after it resumes. Await does not itself create concurrent tasks.",
+    "front_uk": "Чому await asyncio.sleep() дозволяє виконувати інші задачі, хоча поточна корутина продовжує очікувати?",
+    "back_uk": "asyncio.sleep() призупиняє корутину, не блокуючи потік event loop. Інші заплановані задачі можуть виконуватися. Інструкції після await у цій корутині виконуються лише після її відновлення. Await сам по собі не створює конкурентні задачі."
   }
 ]
