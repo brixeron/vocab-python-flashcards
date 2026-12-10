@@ -678,5 +678,13 @@
     "back": "For nonempty input, start write at 1. The prefix nums[:write] contains the distinct values seen so far; nums[write-1] is the last retained value. When nums[read] differs from it, store nums[read] at write and advance write. Return write; for empty input return 0.",
     "front_uk": "Який інваріант забезпечує коректність видалення дублікатів із відсортованого списку на місці через read/write?",
     "back_uk": "Для непорожнього входу почни з write = 1. Префікс nums[:write] містить різні значення обробленої частини; nums[write-1] — останнє збережене значення. Якщо nums[read] відрізняється від нього, запиши nums[read] у write та збільш write. Поверни write; для порожнього входу поверни 0."
+  },
+  {
+    "id": "pyfc-086",
+    "topic": "Big O",
+    "front": "What is the expected time complexity of set(b) followed by a single loop over a with constant-time hash lookups?",
+    "back": "O(m + n), where m = len(b) and n = len(a). Constructing set(b) visits all m input elements, even if some are duplicates. The loop over a contributes O(n) expected time. Include implicit traversal and preprocessing in the total cost.",
+    "front_uk": "Яка очікувана часова складність set(b), після якого йде один цикл по a з пошуком за хешем сталої вартості?",
+    "back_uk": "O(m + n), де m = len(b), n = len(a). Побудова set(b) обходить усі m елементів, навіть якщо є дублікати. Цикл по a додає O(n) очікуваного часу. Враховуй приховані обходи й попередню обробку в загальній вартості."
   }
 ]
