@@ -662,5 +662,13 @@
     "back": "The expected cost under a specified probability distribution of inputs of size n. For linear search, if the target is first with probability 0.9 and last with probability 0.1, the expected comparison count is 0.9 + 0.1n, which is O(n). If the remaining 0.1 always places it second, the expected count is 1.1, which is O(1).",
     "front_uk": "Від чого залежить середня часова складність (average case)?",
     "back_uk": "Від математичного сподівання витрат за заданого розподілу ймовірностей входів розміру n. Для лінійного пошуку, якщо ціль перша з імовірністю 0.9 та остання з імовірністю 0.1, очікувана кількість порівнянь 0.9 + 0.1n, тобто O(n). Якщо в решті 0.1 випадків ціль завжди друга, очікувана кількість 1.1, тобто O(1)."
+  },
+  {
+    "id": "pyfc-084",
+    "topic": "Inheritance",
+    "front": "What is method overriding, and does it change the base class?",
+    "back": "A subclass defines its own method with the same name as a base-class method. For an ordinary method not shadowed by an instance attribute, Python looks in the instance's class and then its base classes according to the method resolution order. The base-class implementation remains unchanged.",
+    "front_uk": "Що таке перевизначення методу і чи змінює воно базовий клас?",
+    "back_uk": "Підклас визначає власний метод з тим самим ім'ям, що й метод базового класу. Для звичайного методу, не перекритого атрибутом екземпляра, Python шукає реалізацію в класі екземпляра, а потім у базових класах відповідно до порядку пошуку методів. Реалізація базового класу не змінюється."
   }
 ]
