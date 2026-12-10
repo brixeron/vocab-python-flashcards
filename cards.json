@@ -614,5 +614,13 @@
     "back": "No. The subclass has its own class namespace. Attribute lookup can continue into the base class when the attribute is not found in the subclass. Inherited methods are not copied into the subclass namespace.",
     "front_uk": "Чи копіює або змінює створення підкласу namespace базового класу?",
     "back_uk": "Ні. Підклас має власний простір імен класу. Якщо атрибут не знайдено в підкласі, пошук може продовжитися в базовому класі. Успадковані методи не копіюються у namespace підкласу."
+  },
+  {
+    "id": "pyfc-078",
+    "topic": "Async Python",
+    "front": "What is the difference between blocking and non-blocking operations?",
+    "back": "A blocking operation prevents the calling thread from continuing while waiting for completion or readiness. A non-blocking operation does not wait when it cannot complete immediately, allowing the thread to perform other work. It does not automatically schedule other tasks.",
+    "front_uk": "Чим відрізняються блокувальні та неблокувальні операції?",
+    "back_uk": "Блокувальна операція не дозволяє поточному потоку продовжувати роботу, поки він очікує завершення або готовності. Неблокувальна операція не чекає, якщо не може завершитися відразу, дозволяючи потоку виконувати іншу роботу. Вона не планує інші задачі автоматично."
   }
 ]
