@@ -670,5 +670,13 @@
     "back": "A subclass defines its own method with the same name as a base-class method. For an ordinary method not shadowed by an instance attribute, Python looks in the instance's class and then its base classes according to the method resolution order. The base-class implementation remains unchanged.",
     "front_uk": "Що таке перевизначення методу і чи змінює воно базовий клас?",
     "back_uk": "Підклас визначає власний метод з тим самим ім'ям, що й метод базового класу. Для звичайного методу, не перекритого атрибутом екземпляра, Python шукає реалізацію в класі екземпляра, а потім у базових класах відповідно до порядку пошуку методів. Реалізація базового класу не змінюється."
+  },
+  {
+    "id": "pyfc-085",
+    "topic": "Two Pointers",
+    "front": "What invariant makes in-place deduplication of a sorted list with read/write pointers correct?",
+    "back": "For nonempty input, start write at 1. The prefix nums[:write] contains the distinct values seen so far; nums[write-1] is the last retained value. When nums[read] differs from it, store nums[read] at write and advance write. Return write; for empty input return 0.",
+    "front_uk": "Який інваріант забезпечує коректність видалення дублікатів із відсортованого списку на місці через read/write?",
+    "back_uk": "Для непорожнього входу почни з write = 1. Префікс nums[:write] містить різні значення обробленої частини; nums[write-1] — останнє збережене значення. Якщо nums[read] відрізняється від нього, запиши nums[read] у write та збільш write. Поверни write; для порожнього входу поверни 0."
   }
 ]
