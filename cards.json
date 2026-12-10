@@ -622,5 +622,13 @@
     "back": "A blocking operation prevents the calling thread from continuing while waiting for completion or readiness. A non-blocking operation does not wait when it cannot complete immediately, allowing the thread to perform other work. It does not automatically schedule other tasks.",
     "front_uk": "Чим відрізняються блокувальні та неблокувальні операції?",
     "back_uk": "Блокувальна операція не дозволяє поточному потоку продовжувати роботу, поки він очікує завершення або готовності. Неблокувальна операція не чекає, якщо не може завершитися відразу, дозволяючи потоку виконувати іншу роботу. Вона не планує інші задачі автоматично."
+  },
+  {
+    "id": "pyfc-079",
+    "topic": "Big O",
+    "front": "Why do triangular nested loops have O(n²) time complexity?",
+    "back": "When the inner iteration count grows or decreases by one per outer iteration, the total can be 1 + 2 + … + n = n(n+1)/2 (or 0 + … + n−1). There are n outer iterations and about n/2 inner iterations on average, so the time is O(n²), assuming constant work per inner iteration.",
+    "front_uk": "Чому вкладені цикли з трикутною кількістю ітерацій мають часову складність O(n²)?",
+    "back_uk": "Коли число внутрішніх ітерацій змінюється на одиницю, загальна кількість може становити 1 + 2 + … + n = n(n+1)/2 (або 0 + … + n−1). Є n зовнішніх ітерацій і приблизно n/2 внутрішніх у середньому, тому час O(n²) за сталої вартості тіла внутрішнього циклу."
   }
 ]
