@@ -590,5 +590,29 @@
     "back": "Read scans every element. Write marks the next position for a retained element. Swap when read finds a retained element, then advance write. The processed prefix before write contains retained elements in original order; the processed gap contains missing values. Time O(n), auxiliary space O(1).",
     "front_uk": "Як read/write вказівники переміщують пропущені значення в кінець на місці, зберігаючи порядок?",
     "back_uk": "Read перебирає всі елементи. Write позначає наступну позицію для елемента, який зберігаємо. Знайшовши такий елемент, обміняй його з елементом у позиції write і збільш write. Оброблений префікс перед write містить збережені елементи в початковому порядку, а оброблений проміжок — пропущені значення. Час O(n), додаткова пам’ять O(1)."
+  },
+  {
+    "id": "pyfc-075",
+    "topic": "Big O",
+    "front": "What is the time complexity of an outer loop with n iterations and an inner loop that halves a value starting at n each time?",
+    "back": "O(n log n). The outer loop runs n times; each inner loop takes O(log n) iterations. Multiply these costs. With only a fixed number of scalar variables, auxiliary space is O(1) under the constant-cost arithmetic model.",
+    "front_uk": "Яка часова складність зовнішнього циклу з n ітераціями та внутрішнього циклу, що щоразу ділить початкове n навпіл?",
+    "back_uk": "O(n log n). Зовнішній цикл виконується n разів, кожен внутрішній — O(log n) ітерацій. Витрати перемножуються. За сталої кількості скалярних змінних додаткова пам’ять O(1) у моделі сталої вартості арифметики."
+  },
+  {
+    "id": "pyfc-076",
+    "topic": "Inheritance",
+    "front": "What is inheritance in Python, and what is its purpose?",
+    "back": "A subclass reuses, extends or overrides behavior defined by a base class. Inheritance typically represents an IS-A relationship and supports code reuse and specialization.",
+    "front_uk": "Що таке успадкування в Python і навіщо воно потрібне?",
+    "back_uk": "Підклас повторно використовує, розширює або перевизначає поведінку базового класу. Успадкування зазвичай відображає відношення IS-A та сприяє повторному використанню коду й спеціалізації."
+  },
+  {
+    "id": "pyfc-077",
+    "topic": "Inheritance",
+    "front": "Does creating a subclass copy or modify the base class's namespace?",
+    "back": "No. The subclass has its own class namespace. Attribute lookup can continue into the base class when the attribute is not found in the subclass. Inherited methods are not copied into the subclass namespace.",
+    "front_uk": "Чи копіює або змінює створення підкласу namespace базового класу?",
+    "back_uk": "Ні. Підклас має власний простір імен класу. Якщо атрибут не знайдено в підкласі, пошук може продовжитися в базовому класі. Успадковані методи не копіюються у namespace підкласу."
   }
 ]
