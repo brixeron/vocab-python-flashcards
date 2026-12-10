@@ -654,5 +654,13 @@
     "back": "asyncio.sleep() suspends the awaiting coroutine without blocking the event-loop thread. Other scheduled tasks can run. Within that coroutine, statements after the await execute only after it resumes. Await does not itself create concurrent tasks.",
     "front_uk": "Чому await asyncio.sleep() дозволяє виконувати інші задачі, хоча поточна корутина продовжує очікувати?",
     "back_uk": "asyncio.sleep() призупиняє корутину, не блокуючи потік event loop. Інші заплановані задачі можуть виконуватися. Інструкції після await у цій корутині виконуються лише після її відновлення. Await сам по собі не створює конкурентні задачі."
+  },
+  {
+    "id": "pyfc-083",
+    "topic": "Big O",
+    "front": "What determines average-case time complexity?",
+    "back": "The expected cost under a specified probability distribution of inputs of size n. For linear search, if the target is first with probability 0.9 and last with probability 0.1, the expected comparison count is 0.9 + 0.1n, which is O(n). If the remaining 0.1 always places it second, the expected count is 1.1, which is O(1).",
+    "front_uk": "Від чого залежить середня часова складність (average case)?",
+    "back_uk": "Від математичного сподівання витрат за заданого розподілу ймовірностей входів розміру n. Для лінійного пошуку, якщо ціль перша з імовірністю 0.9 та остання з імовірністю 0.1, очікувана кількість порівнянь 0.9 + 0.1n, тобто O(n). Якщо в решті 0.1 випадків ціль завжди друга, очікувана кількість 1.1, тобто O(1)."
   }
 ]
