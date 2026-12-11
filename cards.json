@@ -686,5 +686,13 @@
     "back": "O(m + n), where m = len(b) and n = len(a). Constructing set(b) visits all m input elements, even if some are duplicates. The loop over a contributes O(n) expected time. Include implicit traversal and preprocessing in the total cost.",
     "front_uk": "Яка очікувана часова складність set(b), після якого йде один цикл по a з пошуком за хешем сталої вартості?",
     "back_uk": "O(m + n), де m = len(b), n = len(a). Побудова set(b) обходить усі m елементів, навіть якщо є дублікати. Цикл по a додає O(n) очікуваного часу. Враховуй приховані обходи й попередню обробку в загальній вартості."
+  },
+  {
+    "id": "pyfc-087",
+    "topic": "Comprehensions",
+    "front": "Does a comprehension filter such as if s.strip() change the value used by its result expression?",
+    "back": "No. The filter only decides whether an item is included. String methods do not mutate s. For trimmed, lowercased, nonempty strings, use {s.strip().lower() for s in strings if s.strip()}.",
+    "front_uk": "Чи змінює фільтр comprehension, наприклад if s.strip(), значення, яке використовує вираз результату?",
+    "back_uk": "Ні. Фільтр лише вирішує, чи включати елемент. Методи рядків не змінюють s. Для непорожніх очищених рядків у нижньому регістрі використовуй {s.strip().lower() for s in strings if s.strip()}."
   }
 ]
