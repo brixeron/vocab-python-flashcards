@@ -702,5 +702,21 @@
     "back": "Use list(islice(iterator, n)) from itertools. It returns fewer items if the iterator ends early. The same iterator can continue from its current position; no extra item is consumed.",
     "front_uk": "Як отримати не більше n елементів ітератора, не вичерпуючи решту?",
     "back_uk": "Використай list(islice(iterator, n)) з itertools. Якщо ітератор завершиться раніше, результат міститиме менше елементів. Той самий ітератор можна продовжити з поточної позиції; зайвий елемент не споживається."
+  },
+  {
+    "id": "pyfc-089",
+    "topic": "File I/O",
+    "front": "What is the difference between Unicode and UTF-8?",
+    "back": "Unicode defines characters and code points. UTF-8 encodes Unicode code points as bytes, using one to four bytes per code point. It supports Ukrainian characters.",
+    "front_uk": "Чим відрізняються Unicode та UTF-8?",
+    "back_uk": "Unicode визначає символи та їхні кодові точки. UTF-8 кодує кодові точки Unicode у байти, використовуючи від одного до чотирьох байтів на кодову точку. Він підтримує українські символи."
+  },
+  {
+    "id": "pyfc-090",
+    "topic": "File I/O",
+    "front": "How do text and binary file reads differ in Python?",
+    "back": "Text mode decodes bytes into str using an encoding. Binary mode returns bytes without decoding. A wrong text encoding can cause a decoding error or incorrect text.",
+    "front_uk": "Чим відрізняється читання файлу в текстовому та бінарному режимах Python?",
+    "back_uk": "Текстовий режим декодує байти у str за заданим кодуванням. Бінарний режим повертає bytes без декодування. Неправильне кодування може спричинити помилку декодування або спотворений текст."
   }
 ]
