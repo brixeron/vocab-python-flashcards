@@ -718,5 +718,21 @@
     "back": "Text mode decodes bytes into str using an encoding. Binary mode returns bytes without decoding. A wrong text encoding can cause a decoding error or incorrect text.",
     "front_uk": "Чим відрізняється читання файлу в текстовому та бінарному режимах Python?",
     "back_uk": "Текстовий режим декодує байти у str за заданим кодуванням. Бінарний режим повертає bytes без декодування. Неправильне кодування може спричинити помилку декодування або спотворений текст."
+  },
+  {
+    "id": "pyfc-091",
+    "topic": "Inheritance",
+    "front": "Does a subclass's own __init__ automatically execute the base class's __init__?",
+    "back": "No. The subclass initializer must explicitly arrange base initialization, typically with super().__init__(...). Otherwise attributes created only by the base initializer may be missing.",
+    "front_uk": "Чи виконує власний __init__ підкласу автоматично __init__ базового класу?",
+    "back_uk": "Ні. Ініціалізатор підкласу має явно забезпечити базову ініціалізацію, зазвичай через super().__init__(...). Інакше атрибути, створені лише базовим ініціалізатором, можуть бути відсутні."
+  },
+  {
+    "id": "pyfc-092",
+    "topic": "Inheritance",
+    "front": "Does inheritance automatically make instance state shared between objects?",
+    "back": "No. Each instance has its own instance attributes. Different attributes can nevertheless reference the same mutable object, and class attributes can also be shared.",
+    "front_uk": "Чи робить успадкування стан екземплярів автоматично спільним?",
+    "back_uk": "Ні. Кожен екземпляр має власні атрибути екземпляра. Однак різні атрибути можуть посилатися на той самий змінюваний об'єкт, а атрибути класу також можуть бути спільними."
   }
 ]
