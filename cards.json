@@ -734,5 +734,13 @@
     "back": "No. Each instance has its own instance attributes. Different attributes can nevertheless reference the same mutable object, and class attributes can also be shared.",
     "front_uk": "Чи робить успадкування стан екземплярів автоматично спільним?",
     "back_uk": "Ні. Кожен екземпляр має власні атрибути екземпляра. Однак різні атрибути можуть посилатися на той самий змінюваний об'єкт, а атрибути класу також можуть бути спільними."
+  },
+  {
+    "id": "pyfc-093",
+    "topic": "Async Python",
+    "front": "What is the difference between I/O-bound and CPU-bound tasks?",
+    "back": "I/O-bound tasks are limited mainly by waiting for input/output; CPU-bound tasks are limited mainly by computation. Async I/O allows other tasks to run while waiting, but async alone does not speed up CPU-bound computation.",
+    "front_uk": "Чим відрізняються I/O-bound та CPU-bound задачі?",
+    "back_uk": "I/O-bound задачі обмежені переважно очікуванням введення-виведення, а CPU-bound — обчисленнями. Асинхронне I/O дозволяє виконувати інші задачі під час очікування, але сама асинхронність не прискорює CPU-bound обчислення."
   }
 ]
