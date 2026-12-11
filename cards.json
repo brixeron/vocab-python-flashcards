@@ -750,5 +750,13 @@
     "back": "Ignoring overhead, sequential requests take the sum of their durations. Concurrent requests started together take approximately the maximum duration because their waiting periods overlap. One CPU core can coordinate this I/O.",
     "front_uk": "Чим відрізняється загальний час очікування послідовних та конкурентних незалежних I/O-запитів?",
     "back_uk": "Без додаткових витрат послідовні запити займають суму їхніх тривалостей. Конкурентні запити, запущені разом, займають приблизно максимальну тривалість, оскільки періоди очікування перекриваються. Для координації такого I/O достатньо одного CPU-ядра."
+  },
+  {
+    "id": "pyfc-095",
+    "topic": "Two Pointers",
+    "front": "Why can comparing nums[i] with nums[i-1] fail at i = 0 when compressing consecutive equal values?",
+    "back": "At i = 0, nums[i-1] is nums[-1], the last element, not a preceding element. Handle an empty input separately, retain the first element of a nonempty list, and compare consecutive elements starting at i = 1. This preserves separate runs even when their values match.",
+    "front_uk": "Чому порівняння nums[i] з nums[i-1] може бути помилковим при i = 0 під час стискання груп сусідніх однакових значень?",
+    "back_uk": "При i = 0 nums[i-1] — це nums[-1], останній елемент, а не попередній. Окремо оброби порожній вхід, збережи перший елемент непорожнього списку та почни порівнювати сусідні елементи з i = 1. Так окремі групи з однаковими значеннями залишаються окремими."
   }
 ]
