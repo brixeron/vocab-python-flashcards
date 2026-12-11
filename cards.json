@@ -694,5 +694,13 @@
     "back": "No. The filter only decides whether an item is included. String methods do not mutate s. For trimmed, lowercased, nonempty strings, use {s.strip().lower() for s in strings if s.strip()}.",
     "front_uk": "Чи змінює фільтр comprehension, наприклад if s.strip(), значення, яке використовує вираз результату?",
     "back_uk": "Ні. Фільтр лише вирішує, чи включати елемент. Методи рядків не змінюють s. Для непорожніх очищених рядків у нижньому регістрі використовуй {s.strip().lower() for s in strings if s.strip()}."
+  },
+  {
+    "id": "pyfc-088",
+    "topic": "Generators",
+    "front": "How can you consume at most n items from an iterator without exhausting the rest?",
+    "back": "Use list(islice(iterator, n)) from itertools. It returns fewer items if the iterator ends early. The same iterator can continue from its current position; no extra item is consumed.",
+    "front_uk": "Як отримати не більше n елементів ітератора, не вичерпуючи решту?",
+    "back_uk": "Використай list(islice(iterator, n)) з itertools. Якщо ітератор завершиться раніше, результат міститиме менше елементів. Той самий ітератор можна продовжити з поточної позиції; зайвий елемент не споживається."
   }
 ]
