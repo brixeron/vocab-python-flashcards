@@ -742,5 +742,13 @@
     "back": "I/O-bound tasks are limited mainly by waiting for input/output; CPU-bound tasks are limited mainly by computation. Async I/O allows other tasks to run while waiting, but async alone does not speed up CPU-bound computation.",
     "front_uk": "Чим відрізняються I/O-bound та CPU-bound задачі?",
     "back_uk": "I/O-bound задачі обмежені переважно очікуванням введення-виведення, а CPU-bound — обчисленнями. Асинхронне I/O дозволяє виконувати інші задачі під час очікування, але сама асинхронність не прискорює CPU-bound обчислення."
+  },
+  {
+    "id": "pyfc-094",
+    "topic": "Async Python",
+    "front": "How does the total waiting time differ for sequential and concurrent independent I/O requests?",
+    "back": "Ignoring overhead, sequential requests take the sum of their durations. Concurrent requests started together take approximately the maximum duration because their waiting periods overlap. One CPU core can coordinate this I/O.",
+    "front_uk": "Чим відрізняється загальний час очікування послідовних та конкурентних незалежних I/O-запитів?",
+    "back_uk": "Без додаткових витрат послідовні запити займають суму їхніх тривалостей. Конкурентні запити, запущені разом, займають приблизно максимальну тривалість, оскільки періоди очікування перекриваються. Для координації такого I/O достатньо одного CPU-ядра."
   }
 ]
