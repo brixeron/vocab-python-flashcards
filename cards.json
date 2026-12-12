@@ -782,5 +782,13 @@
     "back": "It signals termination at the suspension point and executes the pending finally block. The generator is then exhausted and cannot resume.",
     "front_uk": "Що відбувається, коли close() успішно закриває генератор, призупинений усередині try/finally?",
     "back_uk": "У точці призупинення надходить сигнал завершення, виконується відповідний блок finally. Генератор вичерпано, відновити його виконання вже неможливо."
+  },
+  {
+    "id": "pyfc-099",
+    "topic": "Generators",
+    "front": "Where should you handle normal generator exhaustion?",
+    "back": "In the consuming code, not in an except block inside the generator: normal completion signals exhaustion to the caller. Use next(iterator, default) to return a fallback instead of raising StopIteration.",
+    "front_uk": "Де слід обробляти нормальне вичерпання генератора?",
+    "back_uk": "У коді споживача, а не в except усередині генератора: нормальне завершення сигналізує про вичерпання зовнішньому коду. Використовуй next(iterator, default), щоб отримати запасне значення замість винятку StopIteration."
   }
 ]
