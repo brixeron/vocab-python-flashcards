@@ -758,5 +758,13 @@
     "back": "At i = 0, nums[i-1] is nums[-1], the last element, not a preceding element. Handle an empty input separately, retain the first element of a nonempty list, and compare consecutive elements starting at i = 1. This preserves separate runs even when their values match.",
     "front_uk": "Чому порівняння nums[i] з nums[i-1] може бути помилковим при i = 0 під час стискання груп сусідніх однакових значень?",
     "back_uk": "При i = 0 nums[i-1] — це nums[-1], останній елемент, а не попередній. Окремо оброби порожній вхід, збережи перший елемент непорожнього списку та почни порівнювати сусідні елементи з i = 1. Так окремі групи з однаковими значеннями залишаються окремими."
+  },
+  {
+    "id": "pyfc-096",
+    "topic": "Generators",
+    "front": "What does yield from iterable do inside a generator?",
+    "back": "It delegates iteration to the iterable and yields each of its items individually. An empty iterable yields nothing; execution then continues after yield from.",
+    "front_uk": "Що робить yield from iterable всередині генератора?",
+    "back_uk": "Делегує обхід iterable і видає кожен його елемент окремо. Порожній iterable не видає жодного значення; далі виконання продовжується після yield from."
   }
 ]
