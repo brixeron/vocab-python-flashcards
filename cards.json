@@ -790,5 +790,13 @@
     "back": "In the consuming code, not in an except block inside the generator: normal completion signals exhaustion to the caller. Use next(iterator, default) to return a fallback instead of raising StopIteration.",
     "front_uk": "Де слід обробляти нормальне вичерпання генератора?",
     "back_uk": "У коді споживача, а не в except усередині генератора: нормальне завершення сигналізує про вичерпання зовнішньому коду. Використовуй next(iterator, default), щоб отримати запасне значення замість винятку StopIteration."
+  },
+  {
+    "id": "pyfc-100",
+    "topic": "Inheritance",
+    "front": "Why can Base.method(self) and self.method() produce different results inside an inherited method?",
+    "back": "Base.method(self) explicitly selects the base implementation. self.method() looks up the method on the actual receiver and can select a subclass override, even when the calling method is inherited from Base.",
+    "front_uk": "Чому Base.method(self) та self.method() можуть давати різні результати всередині успадкованого методу?",
+    "back_uk": "Base.method(self) явно вибирає реалізацію базового класу. self.method() шукає метод у фактичного екземпляра й може викликати перевизначення підкласу, навіть коли сам метод-викликач успадкований від Base."
   }
 ]
