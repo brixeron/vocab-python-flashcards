@@ -766,5 +766,21 @@
     "back": "It delegates iteration to the iterable and yields each of its items individually. An empty iterable yields nothing; execution then continues after yield from.",
     "front_uk": "Що робить yield from iterable всередині генератора?",
     "back_uk": "Делегує обхід iterable і видає кожен його елемент окремо. Порожній iterable не видає жодного значення; далі виконання продовжується після yield from."
+  },
+  {
+    "id": "pyfc-097",
+    "topic": "Generators",
+    "front": "How does generator.send(value) differ from next(generator)?",
+    "back": "send(value) resumes a suspended generator and makes its current yield expression evaluate to value. It returns the next yielded value. next(g) is equivalent to g.send(None). Start a new generator before sending a non-None value.",
+    "front_uk": "Чим generator.send(value) відрізняється від next(generator)?",
+    "back_uk": "send(value) відновлює призупинений генератор і передає value як результат поточного виразу yield. Він повертає наступне видане значення. next(g) еквівалентний g.send(None). Перед передачею значення, відмінного від None, генератор потрібно запустити."
+  },
+  {
+    "id": "pyfc-098",
+    "topic": "Generators",
+    "front": "What happens when close() successfully closes a suspended generator inside try/finally?",
+    "back": "It signals termination at the suspension point and executes the pending finally block. The generator is then exhausted and cannot resume.",
+    "front_uk": "Що відбувається, коли close() успішно закриває генератор, призупинений усередині try/finally?",
+    "back_uk": "У точці призупинення надходить сигнал завершення, виконується відповідний блок finally. Генератор вичерпано, відновити його виконання вже неможливо."
   }
 ]
