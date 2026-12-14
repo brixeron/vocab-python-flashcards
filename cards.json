@@ -846,5 +846,13 @@
     "back": "No. The OS scheduler assigns processes to available logical CPUs. CPU affinity can restrict where a worker runs, but it does not reserve a CPU or guarantee simultaneous execution. Separate processes enable parallelism when CPU resources are available.",
     "front_uk": "Чи гарантує пул із N процесів виконання на N різних ядрах CPU?",
     "back_uk": "Ні. Планувальник ОС розподіляє процеси між доступними логічними CPU. CPU affinity може обмежити місце виконання робочого процесу, але не резервує CPU й не гарантує одночасне виконання. Окремі процеси дозволяють паралелізм за наявності ресурсів CPU."
+  },
+  {
+    "id": "pyfc-107",
+    "topic": "Async Python",
+    "front": "Are synchronous/asynchronous and blocking/non-blocking synonyms?",
+    "back": "No. Sync/async describes how a call and its result or completion are organized; blocking/non-blocking describes whether the calling thread must wait for readiness or completion. A synchronous poll can return immediately if no data is ready. An async def coroutine can still block its event-loop thread by calling time.sleep().",
+    "front_uk": "Чи є synchronous/asynchronous і blocking/non-blocking синонімами?",
+    "back_uk": "Ні. Sync/async описує організацію виклику та отримання результату або завершення; blocking/non-blocking — чи мусить потік чекати готовності або завершення. Синхронний poll може негайно повернутися, якщо дані ще не готові. Корутина async def може блокувати потік event loop викликом time.sleep()."
   }
 ]
