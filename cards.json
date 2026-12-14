@@ -798,5 +798,21 @@
     "back": "Base.method(self) explicitly selects the base implementation. self.method() looks up the method on the actual receiver and can select a subclass override, even when the calling method is inherited from Base.",
     "front_uk": "Чому Base.method(self) та self.method() можуть давати різні результати всередині успадкованого методу?",
     "back_uk": "Base.method(self) явно вибирає реалізацію базового класу. self.method() шукає метод у фактичного екземпляра й може викликати перевизначення підкласу, навіть коли сам метод-викликач успадкований від Base."
+  },
+  {
+    "id": "pyfc-101",
+    "topic": "File I/O",
+    "front": "How do r+, w+ and a+ differ?",
+    "back": "All allow reading and writing. r+ requires an existing file and does not truncate it; writing depends on position. w+ truncates or creates a file. a+ opens or creates a file and appends writes to its end.",
+    "front_uk": "Чим відрізняються режими r+, w+ та a+?",
+    "back_uk": "Усі дозволяють читати й записувати. r+ потребує наявного файла й не стирає його при відкритті; запис залежить від позиції. w+ стирає або створює файл. a+ відкриває або створює файл і дописує в кінець."
+  },
+  {
+    "id": "pyfc-102",
+    "topic": "File I/O",
+    "front": "What do seek() and tell() do, and is a text file position always a character index?",
+    "back": "seek() changes the stream position; tell() returns it. After reading to EOF, the position is after the last character. In text mode, a nonzero tell() result is an opaque position cookie, not necessarily a character or byte index; seek(0) returns to the start.",
+    "front_uk": "Що роблять seek() і tell(), і чи завжди позиція текстового файла є індексом символу?",
+    "back_uk": "seek() змінює позицію потоку; tell() повертає її. Після читання до EOF позиція знаходиться після останнього символу. У текстовому режимі ненульовий результат tell() — непрозорий маркер позиції, не обов'язково індекс символу чи байта; seek(0) повертає на початок."
   }
 ]
