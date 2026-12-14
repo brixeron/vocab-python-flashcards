@@ -822,5 +822,13 @@
     "back": "Use open(path, 'wb') and write(data) to create or truncate a file and write bytes; use 'rb' and read() to retrieve bytes. Binary mode does not encode or decode data, and passing encoding is invalid.",
     "front_uk": "Як записати й прочитати сирі байти та чи можна задавати encoding у бінарному режимі?",
     "back_uk": "Використовуй open(path, 'wb') і write(data), щоб створити або очистити файл та записати байти; 'rb' і read() повертають байти. Бінарний режим не кодує й не декодує дані; передавати encoding не можна."
+  },
+  {
+    "id": "pyfc-104",
+    "topic": "Inheritance",
+    "front": "How do isinstance(obj, Base), issubclass(Child, Base) and type(obj) is Base differ?",
+    "back": "isinstance checks an object against a class, including subclasses. issubclass checks class relationships, including indirect inheritance and the class itself. type(obj) is Base checks the exact runtime type.",
+    "front_uk": "Чим відрізняються isinstance(obj, Base), issubclass(Child, Base) та type(obj) is Base?",
+    "back_uk": "isinstance перевіряє об'єкт щодо класу з урахуванням підкласів. issubclass перевіряє відношення між класами, включно з непрямим успадкуванням і самим класом. type(obj) is Base перевіряє точний тип об'єкта."
   }
 ]
