@@ -854,5 +854,21 @@
     "back": "No. Sync/async describes how a call and its result or completion are organized; blocking/non-blocking describes whether the calling thread must wait for readiness or completion. A synchronous poll can return immediately if no data is ready. An async def coroutine can still block its event-loop thread by calling time.sleep().",
     "front_uk": "Чи є synchronous/asynchronous і blocking/non-blocking синонімами?",
     "back_uk": "Ні. Sync/async описує організацію виклику та отримання результату або завершення; blocking/non-blocking — чи мусить потік чекати готовності або завершення. Синхронний poll може негайно повернутися, якщо дані ще не готові. Корутина async def може блокувати потік event loop викликом time.sleep()."
+  },
+  {
+    "id": "pyfc-108",
+    "topic": "Two Pointers",
+    "front": "Why is an in-place read/write filter safe from overwriting unread input?",
+    "back": "Before processing index read, write counts retained elements from earlier iterations and is at most read. Read advances every iteration; write advances at most once per iteration, only when retaining an element. A write to index write therefore cannot overwrite an index beyond read.",
+    "front_uk": "Чому фільтрація на місці через read/write не перезаписує ще не прочитані дані?",
+    "back_uk": "Перед обробкою індексу read змінна write рахує збережені елементи попередніх ітерацій і не перевищує read. Read збільшується на кожній ітерації, write — не більше одного разу й лише при збереженні елемента. Тому запис у write не перезаписує позиції після read."
+  },
+  {
+    "id": "pyfc-109",
+    "topic": "Two Pointers",
+    "front": "How can a sorted list retain at most two copies of each value in place without a counter?",
+    "back": "Let write be the length of the retained prefix. Keep the current value if write < 2 or it differs from nums[write - 2]. The sorted order means equality with the second-last retained value implies that two copies are already retained. Advance write only on retention.",
+    "front_uk": "Як залишити не більше двох входжень кожного значення у відсортованому списку на місці без лічильника повторів?",
+    "back_uk": "Нехай write — довжина збереженого префікса. Зберігай поточне значення, якщо write < 2 або воно відрізняється від nums[write - 2]. Через відсортованість рівність із передостаннім збереженим значенням означає, що вже збережено два входження. Збільшуй write лише після збереження."
   }
 ]
