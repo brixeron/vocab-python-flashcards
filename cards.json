@@ -814,5 +814,13 @@
     "back": "seek() changes the stream position; tell() returns it. After reading to EOF, the position is after the last character. In text mode, a nonzero tell() result is an opaque position cookie, not necessarily a character or byte index; seek(0) returns to the start.",
     "front_uk": "Що роблять seek() і tell(), і чи завжди позиція текстового файла є індексом символу?",
     "back_uk": "seek() змінює позицію потоку; tell() повертає її. Після читання до EOF позиція знаходиться після останнього символу. У текстовому режимі ненульовий результат tell() — непрозорий маркер позиції, не обов'язково індекс символу чи байта; seek(0) повертає на початок."
+  },
+  {
+    "id": "pyfc-103",
+    "topic": "File I/O",
+    "front": "How do you save and load raw bytes, and can you specify encoding in binary mode?",
+    "back": "Use open(path, 'wb') and write(data) to create or truncate a file and write bytes; use 'rb' and read() to retrieve bytes. Binary mode does not encode or decode data, and passing encoding is invalid.",
+    "front_uk": "Як записати й прочитати сирі байти та чи можна задавати encoding у бінарному режимі?",
+    "back_uk": "Використовуй open(path, 'wb') і write(data), щоб створити або очистити файл та записати байти; 'rb' і read() повертають байти. Бінарний режим не кодує й не декодує дані; передавати encoding не можна."
   }
 ]
