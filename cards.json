@@ -838,5 +838,13 @@
     "back": "Threads in one interpreter share its GIL, which limits simultaneous Python bytecode execution. Separate processes have independent interpreters and GILs and can execute Python code in parallel on different CPU cores. Speedup depends on workload and overhead.",
     "front_uk": "Чому multiprocessing може прискорити CPU-bound задачі на чистому Python у звичайному CPython з GIL?",
     "back_uk": "Потоки одного інтерпретатора мають спільний GIL, що обмежує одночасне виконання Python-байткоду. Окремі процеси мають незалежні інтерпретатори та GIL і можуть виконувати Python-код паралельно на різних ядрах CPU. Прискорення залежить від задачі та накладних витрат."
+  },
+  {
+    "id": "pyfc-106",
+    "topic": "Async Python",
+    "front": "Does a pool of N processes guarantee execution on N different CPU cores?",
+    "back": "No. The OS scheduler assigns processes to available logical CPUs. CPU affinity can restrict where a worker runs, but it does not reserve a CPU or guarantee simultaneous execution. Separate processes enable parallelism when CPU resources are available.",
+    "front_uk": "Чи гарантує пул із N процесів виконання на N різних ядрах CPU?",
+    "back_uk": "Ні. Планувальник ОС розподіляє процеси між доступними логічними CPU. CPU affinity може обмежити місце виконання робочого процесу, але не резервує CPU й не гарантує одночасне виконання. Окремі процеси дозволяють паралелізм за наявності ресурсів CPU."
   }
 ]
