@@ -870,5 +870,13 @@
     "back": "Let write be the length of the retained prefix. Keep the current value if write < 2 or it differs from nums[write - 2]. The sorted order means equality with the second-last retained value implies that two copies are already retained. Advance write only on retention.",
     "front_uk": "Як залишити не більше двох входжень кожного значення у відсортованому списку на місці без лічильника повторів?",
     "back_uk": "Нехай write — довжина збереженого префікса. Зберігай поточне значення, якщо write < 2 або воно відрізняється від nums[write - 2]. Через відсортованість рівність із передостаннім збереженим значенням означає, що вже збережено два входження. Збільшуй write лише після збереження."
+  },
+  {
+    "id": "pyfc-110",
+    "topic": "Async Python",
+    "front": "Does asyncio need multiple threads to handle concurrent I/O, and when are threads useful?",
+    "back": "No. A single event loop can run scheduled coroutines concurrently in one thread when they suspend at non-blocking I/O. Threads are an alternative for blocking I/O libraries, or can offload such calls from the event-loop thread.",
+    "front_uk": "Чи потрібні asyncio кілька потоків для конкурентного I/O та коли корисні потоки?",
+    "back_uk": "Ні. Один event loop може конкурентно виконувати заплановані корутини в одному потоці, коли вони призупиняються під час неблокувального I/O. Потоки є альтернативою для блокувальних I/O-бібліотек або дозволяють винести такі виклики з потоку event loop."
   }
 ]
