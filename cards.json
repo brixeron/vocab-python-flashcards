@@ -902,5 +902,13 @@
     "back": "No. With eq=True and frozen=False, a standard dataclass without a custom __hash__ sets __hash__ to None. Equality is based on compared field values for instances of the same type, not identity.",
     "front_uk": "Чи хешовані екземпляри dataclass із типовими налаштуваннями?",
     "back_uk": "Ні. За eq=True та frozen=False стандартний dataclass без власного __hash__ встановлює __hash__ = None. Рівність визначається значеннями порівнюваних полів екземплярів однакового типу, а не ідентичністю."
+  },
+  {
+    "id": "pyfc-114",
+    "topic": "For loops",
+    "front": "What does zip() return, and how does it handle iterables of different lengths?",
+    "back": "A lazy iterator of tuples, one item from each iterable. By default it stops at the shortest iterable. With strict=True (Python 3.10+), unequal lengths raise an error during iteration.",
+    "front_uk": "Що повертає zip() і як працює з iterable різної довжини?",
+    "back_uk": "Лінивий ітератор кортежів: по одному елементу з кожного iterable. За замовчуванням зупиняється на найкоротшому. З strict=True (Python 3.10+) різна довжина спричиняє помилку під час обходу."
   }
 ]
