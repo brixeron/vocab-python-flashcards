@@ -886,5 +886,21 @@
     "back": "Choose stable identity fields and use them consistently in __eq__ and __hash__, for example comparing (self.name, self.region) and hashing that tuple. Exclude mutable non-key fields from both methods, and keep the identity fields unchanged throughout the key's lifetime.",
     "front_uk": "Як власний ключ словника з рівністю за значенням може мати змінювані неключові атрибути?",
     "back_uk": "Вибери стабільні поля ідентичності й узгоджено використовуй їх у __eq__ та __hash__, наприклад порівнюй (self.name, self.region) і хешуй цей кортеж. Виключи змінювані неключові поля з обох методів; поля ідентичності не змінюй протягом життя ключа."
+  },
+  {
+    "id": "pyfc-112",
+    "topic": "Dataclasses",
+    "front": "Which methods does @dataclass generate by default, and why does print() show a field-based representation?",
+    "back": "It generates __init__, __repr__ and __eq__ unless already defined. It does not generate __str__; the default object.__str__ uses __repr__.",
+    "front_uk": "Які методи @dataclass генерує за замовчуванням і чому print() показує представлення з полями?",
+    "back_uk": "Генерує __init__, __repr__ та __eq__, якщо відповідні методи ще не визначено. __str__ не генерується: стандартний object.__str__ використовує __repr__."
+  },
+  {
+    "id": "pyfc-113",
+    "topic": "Dataclasses",
+    "front": "Are instances of a default dataclass hashable?",
+    "back": "No. With eq=True and frozen=False, a standard dataclass without a custom __hash__ sets __hash__ to None. Equality is based on compared field values for instances of the same type, not identity.",
+    "front_uk": "Чи хешовані екземпляри dataclass із типовими налаштуваннями?",
+    "back_uk": "Ні. За eq=True та frozen=False стандартний dataclass без власного __hash__ встановлює __hash__ = None. Рівність визначається значеннями порівнюваних полів екземплярів однакового типу, а не ідентичністю."
   }
 ]
