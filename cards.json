@@ -910,5 +910,13 @@
     "back": "A lazy iterator of tuples, one item from each iterable. By default it stops at the shortest iterable. With strict=True (Python 3.10+), unequal lengths raise an error during iteration.",
     "front_uk": "Що повертає zip() і як працює з iterable різної довжини?",
     "back_uk": "Лінивий ітератор кортежів: по одному елементу з кожного iterable. За замовчуванням зупиняється на найкоротшому. З strict=True (Python 3.10+) різна довжина спричиняє помилку під час обходу."
+  },
+  {
+    "id": "pyfc-115",
+    "topic": "Functions",
+    "front": "What is the syntax of a lambda with a default parameter?",
+    "back": "lambda x=10: x * 2 creates a function whose parameter x defaults to 10. The left side of the colon declares parameters; the expression on the right is returned when called.",
+    "front_uk": "Який синтаксис lambda з параметром за замовчуванням?",
+    "back_uk": "lambda x=10: x * 2 створює функцію з параметром x, типове значення якого 10. Ліворуч від двокрапки — параметри, праворуч — вираз, результат якого повертається при виклику."
   }
 ]
