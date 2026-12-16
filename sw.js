@@ -1,11 +1,11 @@
 "use strict";
 // Bump VERSION and asset query versions together for each published release.
 const PREFIX="vocab-python-flashcards-";
-const VERSION=PREFIX+"v64";
+const VERSION=PREFIX+"v65";
 const scope=new URL(self.registration.scope);
 const url=path=>new URL(path,scope).href;
 const INDEX=url("index.html");
-const ASSETS=[INDEX,url("style.css?v=64"),url("app.js?v=64"),url("cards.json?v=64"),url("manifest.webmanifest"),url("icons/icon-192.png"),url("icons/icon-512.png")];
+const ASSETS=[INDEX,url("style.css?v=65"),url("app.js?v=65"),url("cards.json?v=65"),url("manifest.webmanifest"),url("icons/icon-192.png"),url("icons/icon-512.png")];
 const allowed=new Set(ASSETS);
 self.addEventListener("install",event=>{
   event.waitUntil((async()=>{

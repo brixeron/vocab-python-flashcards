@@ -918,5 +918,13 @@
     "back": "lambda x=10: x * 2 creates a function whose parameter x defaults to 10. The left side of the colon declares parameters; the expression on the right is returned when called.",
     "front_uk": "Який синтаксис lambda з параметром за замовчуванням?",
     "back_uk": "lambda x=10: x * 2 створює функцію з параметром x, типове значення якого 10. Ліворуч від двокрапки — параметри, праворуч — вираз, результат якого повертається при виклику."
+  },
+  {
+    "id": "pyfc-116",
+    "topic": "Dataclasses",
+    "front": "How do you enable natural ordering in a dataclass, and in what order are fields compared?",
+    "back": "Use @dataclass(order=True). It generates __lt__, __le__, __gt__ and __ge__, comparing participating fields lexicographically in declaration order. order=True requires eq=True.",
+    "front_uk": "Як увімкнути природне сортування dataclass і в якому порядку порівнюються поля?",
+    "back_uk": "Використай @dataclass(order=True). Декоратор генерує __lt__, __le__, __gt__ та __ge__, порівнюючи поля, які беруть участь у порівнянні, лексикографічно в порядку їх оголошення. order=True потребує eq=True."
   }
 ]
